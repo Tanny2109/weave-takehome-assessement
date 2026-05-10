@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-04-05",
+  "fetchedAt": "2026-05-10T07:52:10Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 6,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4588,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 53402,
+      "title": "chore(funnels): remove legacy correlation feedback bar",
+      "url": "https://github.com/PostHog/posthog/pull/53402",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-05T18:28:15Z",
+      "createdAt": "2026-04-05T18:05:08Z",
+      "additions": 0,
+      "deletions": 302,
+      "changedFiles": 5,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/utils/eventUsageLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/funnels/funnelCorrelationFeedbackLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/funnels/funnelCorrelationFeedbackLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/insights/views/Funnels/FunnelCorrelation.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/views/Funnels/FunnelCorrelationFeedbackForm.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53398,
+      "title": "fix: rename homepage configure event property from 'value' to 'homepage choice'",
+      "url": "https://github.com/PostHog/posthog/pull/53398",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-05T10:46:25Z",
+      "createdAt": "2026-04-05T10:29:23Z",
+      "additions": 5,
+      "deletions": 3,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/layout/scenes/ConfigurePinnedTabsModal.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53395,
+      "title": "chore(modeling): fix some duckgres related bugs",
+      "url": "https://github.com/PostHog/posthog/pull/53395",
+      "author": {
+        "__typename": "User",
+        "login": "andrewjmcgehee"
+      },
+      "mergedAt": "2026-04-05T01:53:25Z",
+      "createdAt": "2026-04-04T22:54:19Z",
+      "additions": 124,
+      "deletions": 123,
+      "changedFiles": 5,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/temporal/data_modeling/__init__.py"
+        },
+        {
+          "path": "posthog/temporal/data_modeling/activities/__init__.py"
+        },
+        {
+          "path": "posthog/temporal/data_modeling/activities/materialize_view_duckgres.py"
+        },
+        {
+          "path": "posthog/temporal/data_modeling/workflows/materialize_view.py"
+        },
+        {
+          "path": "products/data_warehouse/backend/api/data_modeling_job.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-05T01:38:49Z",
+          "author": {
+            "__typename": "User",
+            "login": "sakce"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53389,
+      "title": "feat(hog-charts): add pinnable tooltip",
+      "url": "https://github.com/PostHog/posthog/pull/53389",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-05T07:40:45Z",
+      "createdAt": "2026-04-04T20:46:59Z",
+      "additions": 361,
+      "deletions": 23,
+      "changedFiles": 6,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/hog-charts/core/Chart.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/hooks/useChartInteraction.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/hooks/useChartInteraction.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/interaction.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/types.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/overlays/Tooltip.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53346,
+      "title": "fix(flags): validate mixed-targeting flags per condition aggregation type",
+      "url": "https://github.com/PostHog/posthog/pull/53346",
+      "author": {
+        "__typename": "User",
+        "login": "dmarticus"
+      },
+      "mergedAt": "2026-04-05T16:31:26Z",
+      "createdAt": "2026-04-03T20:41:27Z",
+      "additions": 111,
+      "deletions": 45,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/api/test/test_feature_flag.py"
+        },
+        {
+          "path": "posthog/models/feature_flag/flag_validation.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51873,
+      "title": "feat(modeling): multiple dags frontend changes",
+      "url": "https://github.com/PostHog/posthog/pull/51873",
+      "author": {
+        "__typename": "User",
+        "login": "andrewjmcgehee"
+      },
+      "mergedAt": "2026-04-05T01:03:48Z",
+      "createdAt": "2026-03-22T21:04:50Z",
+      "additions": 1223,
+      "deletions": 114,
+      "changedFiles": 39,
+      "labels": [],
+      "files": [
+        {
+          "path": ".editorconfig"
+        },
+        {
+          "path": "frontend/package.json"
+        },
+        {
+          "path": "frontend/src/lib/api.ts"
+        },
+        {
+          "path": "frontend/src/scenes/data-warehouse/editor/sqlEditorLogic.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/data-warehouse/saved_queries/dataWarehouseViewsLogic.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/data-warehouse/scene/DataModelingTab.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/data-warehouse/scene/dataModelingLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/data-warehouse/scene/modeling/TableView.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/data-warehouse/scene/modeling/types.ts"
+        },
+        {
+          "path": "frontend/src/scenes/models/NodeDetailDetails.tsx"
+        },
+        {
+          "path": "frontend/src/types.ts"
+        },
+        {
+          "path": "playwright/e2e/sql-editor.spec.ts"
+        },
+        {
+          "path": "pnpm-lock.yaml"
+        },
+        {
+          "path": "posthog/api/__init__.py"
+        },
+        {
+          "path": "products/data_modeling/backend/api/__init__.py"
+        },
+        {
+          "path": "products/data_modeling/backend/api/dag.py"
+        },
+        {
+          "path": "products/data_modeling/backend/api/edge.py"
+        },
+        {
+          "path": "products/data_modeling/backend/api/node.py"
+        },
+        {
+          "path": "products/data_modeling/backend/api/test/test_dag_api.py"
+        },
+        {
+          "path": "products/data_modeling/backend/api/test/test_node_api.py"
+        },
+        {
+          "path": "products/data_modeling/backend/graph.py"
+        },
+        {
+          "path": "products/data_modeling/backend/models/dag.py"
+        },
+        {
+          "path": "products/data_modeling/backend/services/saved_query_dag_sync.py"
+        },
+        {
+          "path": "products/data_modeling/backend/test/test_saved_query_dag_sync.py"
+        },
+        {
+          "path": "products/data_modeling/frontend/DagSelector.tsx"
+        },
+        {
+          "path": "products/data_modeling/frontend/generated/api.schemas.ts"
+        },
+        {
+          "path": "products/data_modeling/frontend/generated/api.ts"
+        },
+        {
+          "path": "products/data_modeling/package.json"
+        },
+        {
+          "path": "products/data_warehouse/backend/api/saved_query.py"
+        },
+        {
+          "path": "products/data_warehouse/backend/test/test_saved_query_dag_sync_integration.py"
+        },
+        {
+          "path": "products/data_warehouse/frontend/generated/api.schemas.ts"
+        },
+        {
+          "path": "services/mcp/src/api/generated.ts"
+        },
+        {
+          "path": "services/mcp/src/generated/data_warehouse/api.ts"
+        },
+        {
+          "path": "services/mcp/src/tools/generated/data_warehouse.ts"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/common/view-create.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/common/view-materialize.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/common/view-run.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/common/view-unmaterialize.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/common/view-update.json"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-24T14:03:02Z",
+          "author": {
+            "__typename": "User",
+            "login": "Gilbert09"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

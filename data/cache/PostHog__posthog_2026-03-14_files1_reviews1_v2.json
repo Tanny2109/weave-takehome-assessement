@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-03-14",
+  "fetchedAt": "2026-05-10T07:49:26Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 11,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4762,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 51062,
+      "title": "feat(analytics-platform): Automated pass of categorising clickhouse errors",
+      "url": "https://github.com/PostHog/posthog/pull/51062",
+      "author": {
+        "__typename": "User",
+        "login": "robbie-c"
+      },
+      "mergedAt": "2026-03-14T13:04:33Z",
+      "createdAt": "2026-03-14T12:39:02Z",
+      "additions": 78,
+      "deletions": 43,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/errors.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-14T12:57:02Z",
+          "author": {
+            "__typename": "User",
+            "login": "sampennington"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51055,
+      "title": "feat: track personal API key auth source on local evaluation endpoint",
+      "url": "https://github.com/PostHog/posthog/pull/51055",
+      "author": {
+        "__typename": "User",
+        "login": "haacked"
+      },
+      "mergedAt": "2026-03-14T19:33:11Z",
+      "createdAt": "2026-03-14T04:24:32Z",
+      "additions": 108,
+      "deletions": 5,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/api/feature_flag.py"
+        },
+        {
+          "path": "posthog/api/test/test_feature_flag.py"
+        },
+        {
+          "path": "posthog/auth.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-14T04:47:33Z",
+          "author": {
+            "__typename": "User",
+            "login": "Piccirello"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51054,
+      "title": "chore(flags): remove unused String payload from PersonalApiKeyInvalid",
+      "url": "https://github.com/PostHog/posthog/pull/51054",
+      "author": {
+        "__typename": "User",
+        "login": "haacked"
+      },
+      "mergedAt": "2026-03-14T22:05:43Z",
+      "createdAt": "2026-03-14T04:02:41Z",
+      "additions": 13,
+      "deletions": 22,
+      "changedFiles": 4,
+      "labels": [],
+      "files": [
+        {
+          "path": "rust/feature-flags/src/api/auth.rs"
+        },
+        {
+          "path": "rust/feature-flags/src/api/errors.rs"
+        },
+        {
+          "path": "rust/feature-flags/src/handler/canonical_log.rs"
+        },
+        {
+          "path": "rust/feature-flags/tests/test_flag_definitions.rs"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-14T22:04:39Z",
+          "author": {
+            "__typename": "User",
+            "login": "patricio-posthog"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51051,
+      "title": "chore(flags): remove PBKDF2 personal API key support from Rust service",
+      "url": "https://github.com/PostHog/posthog/pull/51051",
+      "author": {
+        "__typename": "User",
+        "login": "haacked"
+      },
+      "mergedAt": "2026-03-14T17:49:28Z",
+      "createdAt": "2026-03-14T01:19:40Z",
+      "additions": 121,
+      "deletions": 231,
+      "changedFiles": 5,
+      "labels": [],
+      "files": [
+        {
+          "path": "rust/Cargo.lock"
+        },
+        {
+          "path": "rust/feature-flags/Cargo.toml"
+        },
+        {
+          "path": "rust/feature-flags/src/api/auth.rs"
+        },
+        {
+          "path": "rust/feature-flags/src/metrics/consts.rs"
+        },
+        {
+          "path": "rust/feature-flags/src/utils/test_utils.rs"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-14T14:58:02Z",
+          "author": {
+            "__typename": "User",
+            "login": "patricio-posthog"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51050,
+      "title": "fix(flags): check Redis before negative cache in ReadThroughCache",
+      "url": "https://github.com/PostHog/posthog/pull/51050",
+      "author": {
+        "__typename": "User",
+        "login": "haacked"
+      },
+      "mergedAt": "2026-03-14T17:49:45Z",
+      "createdAt": "2026-03-14T00:02:09Z",
+      "additions": 107,
+      "deletions": 72,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "rust/common/cache/src/read_through.rs"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-14T14:57:45Z",
+          "author": {
+            "__typename": "User",
+            "login": "patricio-posthog"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51048,
+      "title": "fix(replay): mobile recordings show black screen",
+      "url": "https://github.com/PostHog/posthog/pull/51048",
+      "author": {
+        "__typename": "User",
+        "login": "TueHaulund"
+      },
+      "mergedAt": "2026-03-14T08:58:53Z",
+      "createdAt": "2026-03-13T23:56:10Z",
+      "additions": 519,
+      "deletions": 152,
+      "changedFiles": 10,
+      "labels": [],
+      "files": [
+        {
+          "path": "common/replay-shared/src/snapshot-store/SnapshotStore.ts"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-side-panel-actions--unsaved-insight--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-side-panel-actions--unsaved-insight--light.png"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/sessionRecordingDataCoordinatorLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/snapshot-store/SnapshotStore.test.ts"
+        },
+        {
+          "path": "products/metrics/frontend/generated/api.schemas.ts"
+        },
+        {
+          "path": "products/metrics/frontend/generated/api.ts"
+        },
+        {
+          "path": "services/mcp/schema/generated-tool-definitions.json"
+        },
+        {
+          "path": "services/mcp/schema/tool-definitions-all.json"
+        },
+        {
+          "path": "services/mcp/src/tools/generated/cdp_functions.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-14T08:31:36Z",
+          "author": {
+            "__typename": "User",
+            "login": "fasyy612"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51043,
+      "title": "fix: bypass egress proxy when connecting to Clickhouse",
+      "url": "https://github.com/PostHog/posthog/pull/51043",
+      "author": {
+        "__typename": "User",
+        "login": "Piccirello"
+      },
+      "mergedAt": "2026-03-14T22:59:26Z",
+      "createdAt": "2026-03-13T22:21:40Z",
+      "additions": 12,
+      "deletions": 7,
+      "changedFiles": 6,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "posthog/conftest.py"
+        },
+        {
+          "path": "posthog/management/commands/migrate_clickhouse.py"
+        },
+        {
+          "path": "posthog/management/commands/setup_test_environment.py"
+        },
+        {
+          "path": "products/batch_exports/backend/tests/temporal/conftest.py"
+        },
+        {
+          "path": "pyproject.toml"
+        },
+        {
+          "path": "uv.lock"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-13T22:44:26Z",
+          "author": {
+            "__typename": "User",
+            "login": "jghoman"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51041,
+      "title": "fix: veria-fix-support",
+      "url": "https://github.com/PostHog/posthog/pull/51041",
+      "author": {
+        "__typename": "User",
+        "login": "veryayskiy"
+      },
+      "mergedAt": "2026-03-14T02:48:34Z",
+      "createdAt": "2026-03-13T22:05:47Z",
+      "additions": 622,
+      "deletions": 221,
+      "changedFiles": 22,
+      "labels": [],
+      "files": [
+        {
+          "path": "nodejs/src/cdp/async-functions/conversations.ts"
+        },
+        {
+          "path": "nodejs/src/cdp/services/hog-executor.service.test.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/event-processing/prefetch-hog-functions-step.test.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/ingestion-e2e.test.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/person-properties-metadata.e2e.test.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/person-updates-e2e.test.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/pipelines/ingestion-warning-handling-batch-pipeline.test.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/pipelines/pipelines.integration.test.ts"
+        },
+        {
+          "path": "nodejs/src/types.ts"
+        },
+        {
+          "path": "nodejs/src/utils/team-manager.test.ts"
+        },
+        {
+          "path": "nodejs/src/utils/team-manager.ts"
+        },
+        {
+          "path": "nodejs/tests/helpers/team.ts"
+        },
+        {
+          "path": "products/conversations/backend/api/external.py"
+        },
+        {
+          "path": "products/conversations/backend/api/tests/test_external.py"
+        },
+        {
+          "path": "products/conversations/frontend/scenes/settings/SupportSettingsScene.tsx"
+        },
+        {
+          "path": "products/metrics/frontend/generated/api.schemas.ts"
+        },
+        {
+          "path": "products/metrics/frontend/generated/api.ts"
+        },
+        {
+          "path": "products/workflows/frontend/Workflows/hogflows/hogFlowEditorLogic.tsx"
+        },
+        {
+          "path": "services/mcp/schema/generated-tool-definitions.json"
+        },
+        {
+          "path": "services/mcp/schema/tool-definitions-all.json"
+        },
+        {
+          "path": "services/mcp/src/generated/proxy-records/api.ts"
+        },
+        {
+          "path": "services/mcp/src/tools/generated/cdp_functions.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 7
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50954,
+      "title": "fix(ux): ai first nav fixes",
+      "url": "https://github.com/PostHog/posthog/pull/50954",
+      "author": {
+        "__typename": "User",
+        "login": "adamleithp"
+      },
+      "mergedAt": "2026-03-14T04:23:57Z",
+      "createdAt": "2026-03-13T12:59:11Z",
+      "additions": 247,
+      "deletions": 139,
+      "changedFiles": 12,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/layout-project-tree-custom-products--all-products--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/layout-project-tree-custom-products--all-products--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-funnels--funnel-with-inline-events-edit--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-sidepanels--side-panel-activity--dark.png"
+        },
+        {
+          "path": "frontend/src/layout/panel-layout/PanelLayout.tsx"
+        },
+        {
+          "path": "frontend/src/layout/panel-layout/ai-first/Nav.tsx"
+        },
+        {
+          "path": "frontend/src/layout/panel-layout/ai-first/NavLink.tsx"
+        },
+        {
+          "path": "frontend/src/layout/panel-layout/ai-first/tabs/NavTabBrowse.tsx"
+        },
+        {
+          "path": "frontend/src/layout/panel-layout/ai-first/tabs/NavTabChat.tsx"
+        },
+        {
+          "path": "frontend/src/layout/panel-layout/panelLayoutLogic.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/SearchAutocomplete/SearchAutocomplete.tsx"
+        },
+        {
+          "path": "frontend/src/lib/lemon-ui/LemonTree/LemonTree.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 15
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-13T14:22:09Z",
+          "author": {
+            "__typename": "User",
+            "login": "mariusandra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50909,
+      "title": "fix(rbac): apply intersection of selected filters in the new access control UI",
+      "url": "https://github.com/PostHog/posthog/pull/50909",
+      "author": {
+        "__typename": "User",
+        "login": "a-lider"
+      },
+      "mergedAt": "2026-03-14T00:06:06Z",
+      "createdAt": "2026-03-12T23:54:34Z",
+      "additions": 74,
+      "deletions": 46,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/layout/navigation-3000/sidepanel/panels/access_control/ResourceAccessControlsV2/accessControlsLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/layout/navigation-3000/sidepanel/panels/access_control/ResourceAccessControlsV2/accessControlsLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-13T18:25:01Z",
+          "author": {
+            "__typename": "User",
+            "login": "ReeceJones"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50810,
+      "title": "chore(Insights): Classify insight query failures better",
+      "url": "https://github.com/PostHog/posthog/pull/50810",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-03-14T11:06:33Z",
+      "createdAt": "2026-03-12T12:06:18Z",
+      "additions": 76,
+      "deletions": 22,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/errors.py"
+        },
+        {
+          "path": "posthog/hogql_queries/query_runner.py"
+        },
+        {
+          "path": "posthog/hogql_queries/test/test_query_runner.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 15
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-13T19:19:33Z",
+          "author": {
+            "__typename": "User",
+            "login": "robbie-c"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

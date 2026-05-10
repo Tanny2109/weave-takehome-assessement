@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-04-25",
+  "fetchedAt": "2026-05-10T07:54:45Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 17,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4456,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 56348,
+      "title": "fix(signals): cap summarization sweep at 10 sessions per team per fire",
+      "url": "https://github.com/PostHog/posthog/pull/56348",
+      "author": {
+        "__typename": "User",
+        "login": "TueHaulund"
+      },
+      "mergedAt": "2026-04-25T22:39:04Z",
+      "createdAt": "2026-04-25T22:19:22Z",
+      "additions": 1,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/temporal/session_replay/summarization_sweep/constants.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-25T22:22:27Z",
+          "author": {
+            "__typename": "User",
+            "login": "pauldambra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56331,
+      "title": "fix(oauth): gate provisioning deep links behind admin flag",
+      "url": "https://github.com/PostHog/posthog/pull/56331",
+      "author": {
+        "__typename": "User",
+        "login": "MattBro"
+      },
+      "mergedAt": "2026-04-25T20:43:37Z",
+      "createdAt": "2026-04-25T12:36:58Z",
+      "additions": 114,
+      "deletions": 2,
+      "changedFiles": 8,
+      "labels": [],
+      "files": [
+        {
+          "path": "ee/api/agentic_provisioning/test/base.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/test/test_deep_links.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/views.py"
+        },
+        {
+          "path": "posthog/admin/admins/oauth_admin.py"
+        },
+        {
+          "path": "posthog/migrations/1122_oauthapplication_provisioning_can_issue_deep_links.py"
+        },
+        {
+          "path": "posthog/migrations/1123_backfill_provisioning_can_issue_deep_links.py"
+        },
+        {
+          "path": "posthog/migrations/max_migration.txt"
+        },
+        {
+          "path": "posthog/models/oauth.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-25T19:53:24Z",
+          "author": {
+            "__typename": "User",
+            "login": "fercgomes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56322,
+      "title": "fix(visual-review): replace giant spinner empty state with hog",
+      "url": "https://github.com/PostHog/posthog/pull/56322",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-25T17:28:54Z",
+      "createdAt": "2026-04-25T09:03:32Z",
+      "additions": 35,
+      "deletions": 18,
+      "changedFiles": 4,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "pnpm-lock.yaml"
+        },
+        {
+          "path": "products/visual_review/frontend/scenes/VisualReviewRunScene.tsx"
+        },
+        {
+          "path": "products/visual_review/frontend/scenes/visualReviewRunSceneLogic.ts"
+        },
+        {
+          "path": "products/visual_review/package.json"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-25T17:28:52Z",
+          "author": {
+            "__typename": "User",
+            "login": "webjunkie"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56305,
+      "title": "fix: inkeep author assocation",
+      "url": "https://github.com/PostHog/posthog/pull/56305",
+      "author": {
+        "__typename": "User",
+        "login": "sarahxsanders"
+      },
+      "mergedAt": "2026-04-25T01:50:24Z",
+      "createdAt": "2026-04-25T01:28:47Z",
+      "additions": 9,
+      "deletions": 4,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": ".github/workflows/inkeep-agent.yml"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-25T01:48:24Z",
+          "author": {
+            "__typename": "User",
+            "login": "daniloc"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56289,
+      "title": "fix(integrations): accept stateless stripe marketplace install callback",
+      "url": "https://github.com/PostHog/posthog/pull/56289",
+      "author": {
+        "__typename": "User",
+        "login": "MattBro"
+      },
+      "mergedAt": "2026-04-25T01:55:12Z",
+      "createdAt": "2026-04-24T23:08:09Z",
+      "additions": 312,
+      "deletions": 3,
+      "changedFiles": 4,
+      "labels": [
+        "skip-inkeep-docs"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/integrations/integrationsLogic.ts"
+        },
+        {
+          "path": "posthog/api/integration.py"
+        },
+        {
+          "path": "posthog/api/test/test_integration.py"
+        },
+        {
+          "path": "posthog/api/test/test_organization_invites.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 7
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-25T01:12:18Z",
+          "author": {
+            "__typename": "User",
+            "login": "adamleithp"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56253,
+      "title": "chore(lemon-ui): drop react-transition-group from LemonBadge and CardMeta",
+      "url": "https://github.com/PostHog/posthog/pull/56253",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-25T09:14:18Z",
+      "createdAt": "2026-04-24T19:04:16Z",
+      "additions": 61,
+      "deletions": 53,
+      "changedFiles": 3,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/Cards/CardMeta.tsx"
+        },
+        {
+          "path": "frontend/src/lib/lemon-ui/LemonBadge/LemonBadge.scss"
+        },
+        {
+          "path": "frontend/src/lib/lemon-ui/LemonBadge/LemonBadge.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56239,
+      "title": "fix(dagster): verify each ATTACH PART lands in system.parts",
+      "url": "https://github.com/PostHog/posthog/pull/56239",
+      "author": {
+        "__typename": "User",
+        "login": "bciaraldi"
+      },
+      "mergedAt": "2026-04-25T21:19:10Z",
+      "createdAt": "2026-04-24T18:08:22Z",
+      "additions": 15,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/dags/part_breaker.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-24T19:20:30Z",
+          "author": {
+            "__typename": "User",
+            "login": "tpgilmore"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-24T18:38:09Z",
+          "author": {
+            "__typename": "User",
+            "login": "orian"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56225,
+      "title": "feat(subscriptions): gate prompt guide behind its own feature flag",
+      "url": "https://github.com/PostHog/posthog/pull/56225",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-25T18:20:12Z",
+      "createdAt": "2026-04-24T16:47:33Z",
+      "additions": 249,
+      "deletions": 10,
+      "changedFiles": 7,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "ee/api/subscription.py"
+        },
+        {
+          "path": "ee/api/test/test_subscription.py"
+        },
+        {
+          "path": "frontend/src/lib/components/Subscriptions/views/EditSubscription.tsx"
+        },
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "posthog/constants.py"
+        },
+        {
+          "path": "posthog/temporal/subscriptions/snapshot_activities.py"
+        },
+        {
+          "path": "posthog/temporal/subscriptions/test_snapshot_ai_consent.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-25T01:46:36Z",
+          "author": {
+            "__typename": "User",
+            "login": "MattPua"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56176,
+      "title": "feat(insights): render trend lines in TrendsLineChart",
+      "url": "https://github.com/PostHog/posthog/pull/56176",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-25T06:06:55Z",
+      "createdAt": "2026-04-24T13:25:07Z",
+      "additions": 168,
+      "deletions": 8,
+      "changedFiles": 5,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/TrendLines.stories.tsx"
+        },
+        {
+          "path": "frontend/src/lib/statistics.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/statistics.ts"
+        },
+        {
+          "path": "frontend/src/scenes/trends/viz/TrendsLineChartD3.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56146,
+      "title": "fix(sql-editor): gate 'Save as endpoint' behind the endpoints feature flag",
+      "url": "https://github.com/PostHog/posthog/pull/56146",
+      "author": {
+        "__typename": "User",
+        "login": "christiaan-ph"
+      },
+      "mergedAt": "2026-04-25T17:45:22Z",
+      "createdAt": "2026-04-24T11:06:11Z",
+      "additions": 25,
+      "deletions": 14,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/scenes/data-warehouse/editor/SQLEditor.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/data-warehouse/editor/sqlEditorLogic.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-24T11:13:21Z",
+          "author": {
+            "__typename": "User",
+            "login": "sakce"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56025,
+      "title": "fix(sql-editor): stop monaco find widget tooltip flicker",
+      "url": "https://github.com/PostHog/posthog/pull/56025",
+      "author": {
+        "__typename": "User",
+        "login": "georgemunyoro"
+      },
+      "mergedAt": "2026-04-25T08:38:20Z",
+      "createdAt": "2026-04-23T16:47:37Z",
+      "additions": 22,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/lib/monaco/CodeEditor.scss"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-24T13:34:06Z",
+          "author": {
+            "__typename": "User",
+            "login": "mariusandra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55724,
+      "title": "feat(signals): replace hourly clustering with continuous summarization sweep",
+      "url": "https://github.com/PostHog/posthog/pull/55724",
+      "author": {
+        "__typename": "User",
+        "login": "TueHaulund"
+      },
+      "mergedAt": "2026-04-25T21:02:24Z",
+      "createdAt": "2026-04-22T10:50:20Z",
+      "additions": 1729,
+      "deletions": 653,
+      "changedFiles": 38,
+      "labels": [],
+      "files": [
+        {
+          "path": ".github/workflows/container-images-cd.yml"
+        },
+        {
+          "path": ".test_durations"
+        },
+        {
+          "path": "frontend/src/scenes/inbox/SourcesList.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/inbox/inboxSceneLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/inbox/signalSourcesLogic.ts"
+        },
+        {
+          "path": "posthog/api/__init__.py"
+        },
+        {
+          "path": "posthog/management/commands/execute_temporal_workflow.py"
+        },
+        {
+          "path": "posthog/management/commands/start_temporal_worker.py"
+        },
+        {
+          "path": "posthog/management/commands/start_temporal_workflow.py"
+        },
+        {
+          "path": "posthog/temporal/ai/video_segment_clustering/__init__.py"
+        },
+        {
+          "path": "posthog/temporal/ai/video_segment_clustering/clustering_workflow.py"
+        },
+        {
+          "path": "posthog/temporal/ai/video_segment_clustering/constants.py"
+        },
+        {
+          "path": "posthog/temporal/ai/video_segment_clustering/coordinator_activities.py"
+        },
+        {
+          "path": "posthog/temporal/ai/video_segment_clustering/coordinator_workflow.py"
+        },
+        {
+          "path": "posthog/temporal/ai/video_segment_clustering/models.py"
+        },
+        {
+          "path": "posthog/temporal/ai/video_segment_clustering/schedule.py"
+        },
+        {
+          "path": "posthog/temporal/common/search_attributes.py"
+        },
+        {
+          "path": "posthog/temporal/schedule.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/summarize_session.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/summarization_sweep/__init__.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/summarization_sweep/activities.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/summarization_sweep/constants.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/summarization_sweep/models.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/summarization_sweep/reconciler.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/summarization_sweep/schedule.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/summarization_sweep/session_candidates.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/summarization_sweep/workflow.py"
+        },
+        {
+          "path": "posthog/temporal/tests/ai/test_module_integrity.py"
+        },
+        {
+          "path": "posthog/temporal/tests/session_replay/summarization_sweep/__init__.py"
+        },
+        {
+          "path": "posthog/temporal/tests/session_replay/summarization_sweep/conftest.py"
+        },
+        {
+          "path": "posthog/temporal/tests/session_replay/summarization_sweep/test_activities.py"
+        },
+        {
+          "path": "posthog/temporal/tests/session_replay/summarization_sweep/test_reconciler.py"
+        },
+        {
+          "path": "posthog/temporal/tests/session_replay/summarization_sweep/test_workflow.py"
+        },
+        {
+          "path": "products/signals/backend/serializers.py"
+        },
+        {
+          "path": "products/signals/backend/test/test_signal_source_config_api.py"
+        },
+        {
+          "path": "products/signals/backend/views.py"
+        },
+        {
+          "path": "products/tasks/backend/temporal/client.py"
+        },
+        {
+          "path": "products/tasks/backend/temporal/create_snapshot/activities/tests/test_create_snapshot.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 10
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-24T17:14:07Z",
+          "author": {
+            "__typename": "User",
+            "login": "sortafreel"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-24T10:23:56Z",
+          "author": {
+            "__typename": "User",
+            "login": "fasyy612"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55522,
+      "title": "feat(replay): add backend logs minifilter to session inspector",
+      "url": "https://github.com/PostHog/posthog/pull/55522",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-25T21:09:33Z",
+      "createdAt": "2026-04-21T14:23:15Z",
+      "additions": 924,
+      "deletions": 35,
+      "changedFiles": 42,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/components-playerinspector--with-logs-filter--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector--with-logs-filter--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector--with-logs-filter-upsell--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector--with-logs-filter-upsell--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--all-severity-levels--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--all-severity-levels--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--debug-log--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--debug-log--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--error-log--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--error-log--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--error-log-with-badge--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--error-log-with-badge--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--fatal-log--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--fatal-log--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--info-log--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--info-log--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--log-with-grouped-items--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--log-with-grouped-items--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--log-with-long-body--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--log-with-long-body--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--log-with-no-attributes--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--log-with-no-attributes--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--log-with-session-id--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--log-with-session-id--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--trace-log--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--trace-log--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--warn-log--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-playerinspector-itemlog--warn-log--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/PlayerInspector.stories.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/PlayerInspectorControls.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/PlayerInspectorList.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/components/ItemLog.stories.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/components/ItemLog.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/components/PlayerInspectorListItem.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/inspectorListFiltering.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/inspectorListFiltering.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/miniFiltersLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/miniFiltersLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/playerInspectorLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/playerInspectorLogsLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 7
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-24T20:56:16Z",
+          "author": {
+            "__typename": "User",
+            "login": "TueHaulund"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

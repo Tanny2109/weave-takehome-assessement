@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-03-07",
+  "fetchedAt": "2026-05-10T07:48:30Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 12,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4820,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 50277,
+      "title": "fix(batch_exports): adapt tests to DST changes",
+      "url": "https://github.com/PostHog/posthog/pull/50277",
+      "author": {
+        "__typename": "User",
+        "login": "VojtechBartos"
+      },
+      "mergedAt": "2026-03-07T16:28:47Z",
+      "createdAt": "2026-03-07T10:37:17Z",
+      "additions": 9,
+      "deletions": 3,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/api/test/batch_exports/test_create.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-07T16:28:45Z",
+          "author": {
+            "__typename": "User",
+            "login": "fercgomes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50264,
+      "title": "fix(admin): restriction admin panel bug for turbo redirect",
+      "url": "https://github.com/PostHog/posthog/pull/50264",
+      "author": {
+        "__typename": "User",
+        "login": "eli-r-ph"
+      },
+      "mergedAt": "2026-03-07T00:46:16Z",
+      "createdAt": "2026-03-07T00:16:02Z",
+      "additions": 5,
+      "deletions": 11,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/admin/admins/event_ingestion_restriction_config.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-07T00:22:42Z",
+          "author": {
+            "__typename": "User",
+            "login": "nickbest-ph"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50262,
+      "title": "fix(personhog): wrong types on group type mapping",
+      "url": "https://github.com/PostHog/posthog/pull/50262",
+      "author": {
+        "__typename": "User",
+        "login": "nickbest-ph"
+      },
+      "mergedAt": "2026-03-07T00:55:13Z",
+      "createdAt": "2026-03-06T23:29:50Z",
+      "additions": 15,
+      "deletions": 14,
+      "changedFiles": 4,
+      "labels": [],
+      "files": [
+        {
+          "path": "rust/personhog-replica/src/storage/postgres/group.rs"
+        },
+        {
+          "path": "rust/personhog-replica/src/storage/types/group.rs"
+        },
+        {
+          "path": "rust/personhog-replica/tests/common/mod.rs"
+        },
+        {
+          "path": "rust/personhog-router/src/backend/retry.rs"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-07T00:50:29Z",
+          "author": {
+            "__typename": "User",
+            "login": "eli-r-ph"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50206,
+      "title": "fix(toolbar): simplify OAuth flow, remove dead code, fix uiHost for reverse proxy",
+      "url": "https://github.com/PostHog/posthog/pull/50206",
+      "author": {
+        "__typename": "User",
+        "login": "fercgomes"
+      },
+      "mergedAt": "2026-03-07T17:50:50Z",
+      "createdAt": "2026-03-06T15:31:56Z",
+      "additions": 819,
+      "deletions": 821,
+      "changedFiles": 21,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/jest.setup.ts"
+        },
+        {
+          "path": "frontend/src/lib/components/AuthorizedUrlList/authorizedUrlListLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/components/AuthorizedUrlList/authorizedUrlListLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/authentication/loginLogic.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/bar/Toolbar.scss"
+        },
+        {
+          "path": "frontend/src/toolbar/bar/Toolbar.tsx"
+        },
+        {
+          "path": "frontend/src/toolbar/bar/UiHostConfigModal.tsx"
+        },
+        {
+          "path": "frontend/src/toolbar/toolbarConfigLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/toolbarConfigLogic.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/utils.ts"
+        },
+        {
+          "path": "frontend/src/types.ts"
+        },
+        {
+          "path": "posthog/api/test/test_toolbar_oauth_authorize.py"
+        },
+        {
+          "path": "posthog/api/test/test_toolbar_oauth_primitives.py"
+        },
+        {
+          "path": "posthog/api/test/test_user.py"
+        },
+        {
+          "path": "posthog/api/test/test_utils.py"
+        },
+        {
+          "path": "posthog/api/user.py"
+        },
+        {
+          "path": "posthog/api/utils.py"
+        },
+        {
+          "path": "posthog/middleware.py"
+        },
+        {
+          "path": "posthog/settings/web.py"
+        },
+        {
+          "path": "posthog/templates/toolbar_oauth_callback.html"
+        },
+        {
+          "path": "posthog/urls.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 17
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-07T00:15:03Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50197,
+      "title": "fix: account for side panel width in layout in replay",
+      "url": "https://github.com/PostHog/posthog/pull/50197",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-03-07T13:03:48Z",
+      "createdAt": "2026-03-06T14:29:16Z",
+      "additions": 25,
+      "deletions": 10,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/lib/hooks/useWindowSize.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/SessionRecordingsPlaylist.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-06T16:44:44Z",
+          "author": {
+            "__typename": "User",
+            "login": "fasyy612"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50188,
+      "title": "chore(modeling): django command for deleting orphaned schedules",
+      "url": "https://github.com/PostHog/posthog/pull/50188",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-03-07T09:40:13Z",
+      "createdAt": "2026-03-06T13:22:37Z",
+      "additions": 236,
+      "deletions": 1,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/management/commands/create_missing_saved_query_schedules.py"
+        },
+        {
+          "path": "posthog/management/commands/delete_orphaned_saved_query_schedules.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-07T04:00:15Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewjmcgehee"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50120,
+      "title": "feat: add detailed cohort calculation performance metrics",
+      "url": "https://github.com/PostHog/posthog/pull/50120",
+      "author": {
+        "__typename": "User",
+        "login": "gustavohstrassburger"
+      },
+      "mergedAt": "2026-03-07T13:07:59Z",
+      "createdAt": "2026-03-05T23:31:58Z",
+      "additions": 231,
+      "deletions": 56,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/temporal/messaging/realtime_cohort_calculation_workflow.py"
+        },
+        {
+          "path": "posthog/temporal/messaging/realtime_cohort_calculation_workflow_coordinator.py"
+        },
+        {
+          "path": "posthog/temporal/messaging/test/test_realtime_cohort_calculation_workflow.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 9
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-07T00:01:40Z",
+          "author": {
+            "__typename": "User",
+            "login": "dmarticus"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50109,
+      "title": "fix: apply aggregation axis formatting to box plot charts",
+      "url": "https://github.com/PostHog/posthog/pull/50109",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-03-07T13:37:55Z",
+      "createdAt": "2026-03-05T21:56:34Z",
+      "additions": 26,
+      "deletions": 22,
+      "changedFiles": 4,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/queries/nodes/InsightViz/InsightDisplayConfig.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/views/BoxPlot/BoxPlotChart.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/views/BoxPlot/BoxPlotResultsTable.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/views/BoxPlot/boxPlotChartLogic.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-07T13:37:53Z",
+          "author": {
+            "__typename": "User",
+            "login": "sakce"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49913,
+      "title": "feat(temporal): improve realtime cohort calculation workflows with consistent bucket configurability",
+      "url": "https://github.com/PostHog/posthog/pull/49913",
+      "author": {
+        "__typename": "User",
+        "login": "gustavohstrassburger"
+      },
+      "mergedAt": "2026-03-07T01:39:33Z",
+      "createdAt": "2026-03-04T22:59:40Z",
+      "additions": 90,
+      "deletions": 12,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/settings/schedules.py"
+        },
+        {
+          "path": "posthog/temporal/messaging/schedule.py"
+        },
+        {
+          "path": "posthog/temporal/messaging/test/test_realtime_cohort_calculation_workflow.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-06T20:52:28Z",
+          "author": {
+            "__typename": "User",
+            "login": "dmarticus"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49791,
+      "title": "feat: add Stripe APP 0.1d signature verification, health, and services endpoints",
+      "url": "https://github.com/PostHog/posthog/pull/49791",
+      "author": {
+        "__typename": "User",
+        "login": "MattBro"
+      },
+      "mergedAt": "2026-03-07T00:10:44Z",
+      "createdAt": "2026-03-04T12:11:09Z",
+      "additions": 530,
+      "deletions": 0,
+      "changedFiles": 9,
+      "labels": [],
+      "files": [
+        {
+          "path": "ee/api/agentic_provisioning/__init__.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/signature.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/test/__init__.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/test/base.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/test/test_health.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/test/test_services.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/test/test_signature.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/views.py"
+        },
+        {
+          "path": "ee/urls.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 8
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-06T21:49:46Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-06T21:27:58Z",
+          "author": {
+            "__typename": "User",
+            "login": "gantoine"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49149,
+      "title": "feat: scrollable shadows now use base ui scroll area and shadows are done with CSS",
+      "url": "https://github.com/PostHog/posthog/pull/49149",
+      "author": {
+        "__typename": "User",
+        "login": "adamleithp"
+      },
+      "mergedAt": "2026-03-07T13:58:13Z",
+      "createdAt": "2026-02-25T23:16:34Z",
+      "additions": 63,
+      "deletions": 122,
+      "changedFiles": 6,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/jest.setup.ts"
+        },
+        {
+          "path": "frontend/src/lib/components/ScrollableShadows/ScrollableShadows.scss"
+        },
+        {
+          "path": "frontend/src/lib/components/ScrollableShadows/ScrollableShadows.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hooks/useScrollable.ts"
+        },
+        {
+          "path": "frontend/src/lib/lemon-ui/LemonTable/LemonTable.scss"
+        },
+        {
+          "path": "frontend/src/scenes/insights/InsightTooltip/InsightTooltip.scss"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-06T17:48:46Z",
+          "author": {
+            "__typename": "User",
+            "login": "Twixes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-03-01",
+  "fetchedAt": "2026-05-10T07:47:15Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 17,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4874,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 49475,
+      "title": "chore(sandbox): whitelist modal.host domains",
+      "url": "https://github.com/PostHog/posthog/pull/49475",
+      "author": {
+        "__typename": "User",
+        "login": "joshsny"
+      },
+      "mergedAt": "2026-03-01T22:07:17Z",
+      "createdAt": "2026-03-01T21:28:49Z",
+      "additions": 13,
+      "deletions": 3,
+      "changedFiles": 2,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "products/tasks/backend/api.py"
+        },
+        {
+          "path": "products/tasks/backend/tests/test_api.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T21:34:12Z",
+          "author": {
+            "__typename": "User",
+            "login": "Twixes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49468,
+      "title": "feat: sort projects in weekly digest",
+      "url": "https://github.com/PostHog/posthog/pull/49468",
+      "author": {
+        "__typename": "User",
+        "login": "ablaszkiewicz"
+      },
+      "mergedAt": "2026-03-01T19:11:27Z",
+      "createdAt": "2026-03-01T14:09:27Z",
+      "additions": 5,
+      "deletions": 2,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/tasks/email.py"
+        },
+        {
+          "path": "posthog/tasks/scheduled.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T17:06:55Z",
+          "author": {
+            "__typename": "User",
+            "login": "Piccirello"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49467,
+      "title": "fix(frontend): use snapshot dimensions for canvas replay sizing",
+      "url": "https://github.com/PostHog/posthog/pull/49467",
+      "author": {
+        "__typename": "User",
+        "login": "TueHaulund"
+      },
+      "mergedAt": "2026-03-01T18:26:17Z",
+      "createdAt": "2026-03-01T13:51:02Z",
+      "additions": 172,
+      "deletions": 2,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/scenes/session-recordings/player/rrweb/canvas/canvas-plugin.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/rrweb/canvas/canvas-plugin.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T18:16:26Z",
+          "author": {
+            "__typename": "User",
+            "login": "pauldambra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49458,
+      "title": "feat: configure httpx and aiohttp to use egress proxy",
+      "url": "https://github.com/PostHog/posthog/pull/49458",
+      "author": {
+        "__typename": "User",
+        "login": "Piccirello"
+      },
+      "mergedAt": "2026-03-01T18:13:19Z",
+      "createdAt": "2026-03-01T01:33:22Z",
+      "additions": 74,
+      "deletions": 43,
+      "changedFiles": 20,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "ee/billing/salesforce_enrichment/harmonic_client.py"
+        },
+        {
+          "path": "ee/tasks/subscriptions/slack_subscriptions.py"
+        },
+        {
+          "path": "ee/vercel/client.py"
+        },
+        {
+          "path": "posthog/api/user.py"
+        },
+        {
+          "path": "posthog/dags/common/resources.py"
+        },
+        {
+          "path": "posthog/management/commands/create_channel_definitions_file.py"
+        },
+        {
+          "path": "posthog/security/outbound_proxy.py"
+        },
+        {
+          "path": "posthog/security/test/test_outbound_proxy.py"
+        },
+        {
+          "path": "posthog/tasks/exports/image_exporter.py"
+        },
+        {
+          "path": "posthog/temporal/data_imports/sources/buildbetter/buildbetter.py"
+        },
+        {
+          "path": "posthog/temporal/data_imports/sources/linear/linear.py"
+        },
+        {
+          "path": "posthog/temporal/data_imports/sources/pinterest_ads/utils.py"
+        },
+        {
+          "path": "posthog/temporal/data_imports/sources/shopify/shopify.py"
+        },
+        {
+          "path": "posthog/temporal/data_imports/sources/vitally/vitally.py"
+        },
+        {
+          "path": "posthog/temporal/ingestion_acceptance_test/client.py"
+        },
+        {
+          "path": "products/batch_exports/backend/temporal/destinations/http_batch_export.py"
+        },
+        {
+          "path": "products/llm_analytics/backend/llm/providers/openrouter.py"
+        },
+        {
+          "path": "products/llm_analytics/backend/llm/providers/test/test_openrouter.py"
+        },
+        {
+          "path": "products/web_analytics/dags/cache_favicons.py"
+        },
+        {
+          "path": "products/workflows/backend/services/customerio_client.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T11:06:48Z",
+          "author": {
+            "__typename": "User",
+            "login": "adamleithp"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49457,
+      "title": "fix: exclude soft-deleted feature flags from usage report counts",
+      "url": "https://github.com/PostHog/posthog/pull/49457",
+      "author": {
+        "__typename": "User",
+        "login": "haacked"
+      },
+      "mergedAt": "2026-03-01T19:02:37Z",
+      "createdAt": "2026-03-01T00:02:11Z",
+      "additions": 14,
+      "deletions": 2,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/tasks/test/test_usage_report.py"
+        },
+        {
+          "path": "posthog/tasks/usage_report.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T00:48:23Z",
+          "author": {
+            "__typename": "User",
+            "login": "patricio-posthog"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49451,
+      "title": "fix(insights): navigate to correct settings section for test account filter",
+      "url": "https://github.com/PostHog/posthog/pull/49451",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-03-01T19:42:18Z",
+      "createdAt": "2026-02-28T20:56:41Z",
+      "additions": 6,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/TestAccountFiltersSwitch.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T19:42:16Z",
+          "author": {
+            "__typename": "User",
+            "login": "veryayskiy"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49447,
+      "title": "fix(frontend): replace useState+useEffect with useMemo in SimpleKeyValueList",
+      "url": "https://github.com/PostHog/posthog/pull/49447",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-03-01T18:30:50Z",
+      "createdAt": "2026-02-28T18:25:00Z",
+      "additions": 3,
+      "deletions": 8,
+      "changedFiles": 4,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-success--recordings-play-list-with-pinned-recordings--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-user-paths--user-paths--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-user-paths--user-paths--light.png"
+        },
+        {
+          "path": "frontend/src/lib/components/SimpleKeyValueList.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T18:30:05Z",
+          "author": {
+            "__typename": "User",
+            "login": "TueHaulund"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49412,
+      "title": "feat(onboarding): allow feature flag payload to override onboarding heading",
+      "url": "https://github.com/PostHog/posthog/pull/49412",
+      "author": {
+        "__typename": "User",
+        "login": "fercgomes"
+      },
+      "mergedAt": "2026-03-01T21:16:59Z",
+      "createdAt": "2026-02-27T21:42:10Z",
+      "additions": 12,
+      "deletions": 6,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/onboarding/productSelection/ProductSelection.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T21:16:57Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49397,
+      "title": "feat: add excluded projects note",
+      "url": "https://github.com/PostHog/posthog/pull/49397",
+      "author": {
+        "__typename": "User",
+        "login": "ablaszkiewicz"
+      },
+      "mergedAt": "2026-03-01T13:57:10Z",
+      "createdAt": "2026-02-27T19:15:11Z",
+      "additions": 12,
+      "deletions": 2,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/tasks/email.py"
+        },
+        {
+          "path": "posthog/tasks/test/preview_error_tracking_digest.py"
+        },
+        {
+          "path": "posthog/templates/email/error_tracking_weekly_digest.html"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-02-27T20:12:35Z",
+          "author": {
+            "__typename": "User",
+            "login": "Piccirello"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 49347,
+      "title": "fix(endpoints): fix pagination when inline execution",
+      "url": "https://github.com/PostHog/posthog/pull/49347",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-03-01T11:41:07Z",
+      "createdAt": "2026-02-27T12:30:58Z",
+      "additions": 65,
+      "deletions": 4,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/endpoints/backend/api.py"
+        },
+        {
+          "path": "products/endpoints/backend/tests/test_endpoint_execution.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T11:06:26Z",
+          "author": {
+            "__typename": "User",
+            "login": "adamleithp"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 48999,
+      "title": "fix: extract NoEventsBanner and only mount polling when banner is visible",
+      "url": "https://github.com/PostHog/posthog/pull/48999",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-03-01T18:16:56Z",
+      "createdAt": "2026-02-24T23:36:45Z",
+      "additions": 75,
+      "deletions": 73,
+      "changedFiles": 3,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/layout/navigation/ProjectNotice.tsx"
+        },
+        {
+          "path": "frontend/src/layout/navigation/noEventsBannerLogic.ts"
+        },
+        {
+          "path": "frontend/src/layout/navigation/projectNoticeLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-01T17:06:37Z",
+          "author": {
+            "__typename": "User",
+            "login": "Piccirello"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 48311,
+      "title": "feat(settings): add OAuth applications section to organization settings",
+      "url": "https://github.com/PostHog/posthog/pull/48311",
+      "author": {
+        "__typename": "User",
+        "login": "fercgomes"
+      },
+      "mergedAt": "2026-03-01T16:22:27Z",
+      "createdAt": "2026-02-18T13:46:49Z",
+      "additions": 1243,
+      "deletions": 1,
+      "changedFiles": 23,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-user-paths--user-paths--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-user-paths--user-paths--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-other-settings-organization-oauth-apps--empty--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-other-settings-organization-oauth-apps--empty--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-other-settings-organization-oauth-apps--with-apps--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-other-settings-organization-oauth-apps--with-apps--light.png"
+        },
+        {
+          "path": "frontend/src/generated/core/api.schemas.ts"
+        },
+        {
+          "path": "frontend/src/generated/core/api.ts"
+        },
+        {
+          "path": "frontend/src/lib/api.ts"
+        },
+        {
+          "path": "frontend/src/scenes/settings/SettingsMap.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/settings/organization/OAuthApps.stories.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/settings/organization/OAuthApps.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/settings/organization/oauthAppsLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/settings/organization/oauthAppsLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/settings/types.ts"
+        },
+        {
+          "path": "posthog/api/__init__.py"
+        },
+        {
+          "path": "posthog/api/oauth/__init__.py"
+        },
+        {
+          "path": "posthog/api/oauth/application.py"
+        },
+        {
+          "path": "posthog/api/oauth/test_application.py"
+        },
+        {
+          "path": "products/alerts/frontend/generated/api.schemas.ts"
+        },
+        {
+          "path": "products/alerts/frontend/generated/api.ts"
+        },
+        {
+          "path": "products/mcp_store/frontend/generated/api.schemas.ts"
+        },
+        {
+          "path": "products/mcp_store/frontend/generated/api.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-02-25T14:57:42Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 48120,
+      "title": "feat(toolbar): switch toolbar from temporary tokens to OAuth",
+      "url": "https://github.com/PostHog/posthog/pull/48120",
+      "author": {
+        "__typename": "User",
+        "login": "fercgomes"
+      },
+      "mergedAt": "2026-03-01T19:39:08Z",
+      "createdAt": "2026-02-17T00:41:44Z",
+      "additions": 585,
+      "deletions": 127,
+      "changedFiles": 21,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-user-paths--user-paths--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-user-paths--user-paths--light.png"
+        },
+        {
+          "path": "frontend/src/lib/components/AuthorizedUrlList/AuthorizedUrlList.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/AuthorizedUrlList/authorizedUrlListLogic.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/Toolbar.stories.tsx"
+        },
+        {
+          "path": "frontend/src/toolbar/actions/actionsLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/actions/actionsTabLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/actions/actionsTabLogic.tsx"
+        },
+        {
+          "path": "frontend/src/toolbar/experiments/experimentsTabLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/flags/flagsToolbarLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/product-tours/StepCard.tsx"
+        },
+        {
+          "path": "frontend/src/toolbar/toolbarAuth.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/toolbarConfigLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/toolbarConfigLogic.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/utils.ts"
+        },
+        {
+          "path": "frontend/src/types.ts"
+        },
+        {
+          "path": "posthog/api/test/test_toolbar_oauth_authorize.py"
+        },
+        {
+          "path": "posthog/api/test/test_toolbar_oauth_endpoint_auth.py"
+        },
+        {
+          "path": "posthog/api/test/test_toolbar_oauth_primitives.py"
+        },
+        {
+          "path": "posthog/api/user.py"
+        },
+        {
+          "path": "posthog/settings/web.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 19
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-02-27T21:12:13Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

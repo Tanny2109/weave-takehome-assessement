@@ -1,0 +1,709 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-04-19",
+  "fetchedAt": "2026-05-10T07:53:52Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 16,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4500,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 55205,
+      "title": "feat(llma): gate eval-report schedulers behind a dogfood team allowlist",
+      "url": "https://github.com/PostHog/posthog/pull/55205",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-19T22:43:08Z",
+      "createdAt": "2026-04-19T21:49:28Z",
+      "additions": 156,
+      "deletions": 0,
+      "changedFiles": 3,
+      "labels": [
+        "team/llm-analytics",
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/temporal/llm_analytics/eval_reports/activities.py"
+        },
+        {
+          "path": "posthog/temporal/llm_analytics/eval_reports/constants.py"
+        },
+        {
+          "path": "posthog/temporal/llm_analytics/eval_reports/test/test_activities.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55202,
+      "title": "fix(llma): render runs in Reports tab, and make agent TZ-aware",
+      "url": "https://github.com/PostHog/posthog/pull/55202",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-19T21:31:53Z",
+      "createdAt": "2026-04-19T20:48:18Z",
+      "additions": 49,
+      "deletions": 29,
+      "changedFiles": 4,
+      "labels": [
+        "team/llm-analytics",
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/temporal/llm_analytics/eval_reports/activities.py"
+        },
+        {
+          "path": "posthog/temporal/llm_analytics/eval_reports/report_agent/test/test_tools.py"
+        },
+        {
+          "path": "posthog/temporal/llm_analytics/eval_reports/report_agent/tools.py"
+        },
+        {
+          "path": "products/llm_analytics/frontend/evaluations/evaluationReportLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55201,
+      "title": "chore(llma): prefix eval-reports workflow/schedule names with llma-eval-reports-",
+      "url": "https://github.com/PostHog/posthog/pull/55201",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-19T20:42:30Z",
+      "createdAt": "2026-04-19T20:16:33Z",
+      "additions": 7,
+      "deletions": 6,
+      "changedFiles": 1,
+      "labels": [
+        "team/llm-analytics"
+      ],
+      "files": [
+        {
+          "path": "posthog/temporal/llm_analytics/eval_reports/constants.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-19T20:23:58Z",
+          "author": {
+            "__typename": "User",
+            "login": "pauldambra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55200,
+      "title": "fix(activity): keep saved-query label when test-account filter toggled",
+      "url": "https://github.com/PostHog/posthog/pull/55200",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-19T21:43:44Z",
+      "createdAt": "2026-04-19T19:50:14Z",
+      "additions": 18,
+      "deletions": 6,
+      "changedFiles": 4,
+      "labels": [
+        "stamphog",
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/scenes-app-events--event-explorer--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-events--event-explorer--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/queries/nodes/DataTable/SavedQueries.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55199,
+      "title": "feat: Add analytics capture for project tree item and folder clicks",
+      "url": "https://github.com/PostHog/posthog/pull/55199",
+      "author": {
+        "__typename": "User",
+        "login": "rafaeelaudibert"
+      },
+      "mergedAt": "2026-04-19T18:03:19Z",
+      "createdAt": "2026-04-19T17:45:52Z",
+      "additions": 14,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/layout/panel-layout/ProjectTree/ProjectTree.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-19T17:46:47Z",
+          "author": {
+            "__typename": "User",
+            "login": "fercgomes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55197,
+      "title": "fix(llma): remember test-account filter toggle across visits",
+      "url": "https://github.com/PostHog/posthog/pull/55197",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-19T21:26:03Z",
+      "createdAt": "2026-04-19T16:37:29Z",
+      "additions": 24,
+      "deletions": 3,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "products/llm_analytics/frontend/llmAnalyticsSharedLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55196,
+      "title": "fix(activity): remember test-account filter toggle across visits",
+      "url": "https://github.com/PostHog/posthog/pull/55196",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-19T19:43:35Z",
+      "createdAt": "2026-04-19T15:58:35Z",
+      "additions": 40,
+      "deletions": 15,
+      "changedFiles": 6,
+      "labels": [
+        "stamphog",
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/scenes-app-events--event-explorer--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-events--event-explorer--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/scenes/activity/explore/defaults.ts"
+        },
+        {
+          "path": "frontend/src/scenes/activity/explore/eventsSceneLogic.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/activity/explore/sessionsSceneLogic.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55194,
+      "title": "feat: Add Cmd+K helper banner to project tree",
+      "url": "https://github.com/PostHog/posthog/pull/55194",
+      "author": {
+        "__typename": "User",
+        "login": "rafaeelaudibert"
+      },
+      "mergedAt": "2026-04-19T15:40:26Z",
+      "createdAt": "2026-04-19T15:14:39Z",
+      "additions": 49,
+      "deletions": 9,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/layout/panel-layout/ProjectTree/ProjectTree.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55193,
+      "title": "fix: Remove settings check",
+      "url": "https://github.com/PostHog/posthog/pull/55193",
+      "author": {
+        "__typename": "User",
+        "login": "rafaeelaudibert"
+      },
+      "mergedAt": "2026-04-19T14:53:15Z",
+      "createdAt": "2026-04-19T14:14:19Z",
+      "additions": 3,
+      "deletions": 9,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/layout/navigation-3000/sidepanel/sidePanelLogic.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55053,
+      "title": "feat: et recommendations - alerts",
+      "url": "https://github.com/PostHog/posthog/pull/55053",
+      "author": {
+        "__typename": "User",
+        "login": "ablaszkiewicz"
+      },
+      "mergedAt": "2026-04-19T13:06:18Z",
+      "createdAt": "2026-04-17T10:56:33Z",
+      "additions": 647,
+      "deletions": 193,
+      "changedFiles": 15,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/scenes/hog-functions/AlertWizard/AlertWizard.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/hog-functions/AlertWizard/AlertWizardStepper.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/hog-functions/AlertWizard/alertWizardLogic.ts"
+        },
+        {
+          "path": "products/error_tracking/backend/api/test/test_recommendations.py"
+        },
+        {
+          "path": "products/error_tracking/backend/recommendations/__init__.py"
+        },
+        {
+          "path": "products/error_tracking/backend/recommendations/alerts.py"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingConfigurationScene/alerting/ErrorTrackingAlerting.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingConfigurationScene/alerting/alertWizardConfig.ts"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/tabs/recommendations/AlertsRecommendationCard.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/tabs/recommendations/CrossSellRecommendationCard.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/tabs/recommendations/ListRecommendationCard.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/tabs/recommendations/RecommendationCard.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/tabs/recommendations/RecommendationsTab.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/tabs/recommendations/recommendationsTabLogic.ts"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/tabs/recommendations/types.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 13
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-18T19:48:09Z",
+          "author": {
+            "__typename": "User",
+            "login": "cat-ph"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 54682,
+      "title": "feat(replay): add session tagging activity to summarization workflow",
+      "url": "https://github.com/PostHog/posthog/pull/54682",
+      "author": {
+        "__typename": "User",
+        "login": "TueHaulund"
+      },
+      "mergedAt": "2026-04-19T20:31:10Z",
+      "createdAt": "2026-04-15T11:17:12Z",
+      "additions": 268,
+      "deletions": 17,
+      "changedFiles": 10,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/scenes/session-recordings/player/PlayerSummaryViews.tsx"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/__init__.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/activities/__init__.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/activities/a4_consolidate_video_segments.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/activities/a7_tag_and_highlight_session.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/activities/a8_cleanup_gemini_file.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/summarize_session.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/types/video.py"
+        },
+        {
+          "path": "posthog/temporal/tests/ai/test_module_integrity.py"
+        },
+        {
+          "path": "services/mcp/src/tools/generated/error_tracking.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-16T15:02:44Z",
+          "author": {
+            "__typename": "User",
+            "login": "fasyy612"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 54367,
+      "title": "feat(llma): wire up auto-create hook, generated types, and MCP tools (5/5)",
+      "url": "https://github.com/PostHog/posthog/pull/54367",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-19T15:35:20Z",
+      "createdAt": "2026-04-13T22:01:32Z",
+      "additions": 86,
+      "deletions": 27,
+      "changedFiles": 4,
+      "labels": [
+        "team/llm-analytics"
+      ],
+      "files": [
+        {
+          "path": "products/llm_analytics/backend/api/evaluations.py"
+        },
+        {
+          "path": "products/llm_analytics/backend/api/test/test_evaluations.py"
+        },
+        {
+          "path": "products/llm_analytics/backend/models/evaluations.py"
+        },
+        {
+          "path": "products/llm_analytics/backend/models/test/test_evaluations.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-17T12:45:40Z",
+          "author": {
+            "__typename": "User",
+            "login": "carlos-marchal-ph"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 54366,
+      "title": "feat(llma): add evaluation reports frontend (4/5)",
+      "url": "https://github.com/PostHog/posthog/pull/54366",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-19T14:35:21Z",
+      "createdAt": "2026-04-13T22:01:30Z",
+      "additions": 1324,
+      "deletions": 0,
+      "changedFiles": 8,
+      "labels": [
+        "team/llm-analytics"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "products/llm_analytics/frontend/evaluations/LLMAnalyticsEvaluation.tsx"
+        },
+        {
+          "path": "products/llm_analytics/frontend/evaluations/components/EvaluationReportConfig.tsx"
+        },
+        {
+          "path": "products/llm_analytics/frontend/evaluations/components/EvaluationReportViewer.tsx"
+        },
+        {
+          "path": "products/llm_analytics/frontend/evaluations/components/EvaluationReportsTab.tsx"
+        },
+        {
+          "path": "products/llm_analytics/frontend/evaluations/evaluationReportLogic.ts"
+        },
+        {
+          "path": "products/llm_analytics/frontend/evaluations/llmEvaluationLogic.ts"
+        },
+        {
+          "path": "products/llm_analytics/frontend/evaluations/types.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 9
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-17T12:25:55Z",
+          "author": {
+            "__typename": "User",
+            "login": "carlos-marchal-ph"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53858,
+      "title": "feat(events): add save-as-action to events table more menu",
+      "url": "https://github.com/PostHog/posthog/pull/53858",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-19T20:26:52Z",
+      "createdAt": "2026-04-09T12:45:51Z",
+      "additions": 556,
+      "deletions": 551,
+      "changedFiles": 8,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/models/saveAsActionDialog.test.tsx"
+        },
+        {
+          "path": "frontend/src/models/saveAsActionDialog.tsx"
+        },
+        {
+          "path": "frontend/src/queries/nodes/DataTable/EventRowActions.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/activity/explore/createActionFromEvent.test.js"
+        },
+        {
+          "path": "frontend/src/scenes/activity/explore/createActionFromEvent.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/SaveAsActionBanner.test.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/SaveAsActionBanner.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/saveAsActionLogic.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 10
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-19T20:26:49Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewm4894"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53855,
+      "title": "feat(insights): add save-as-action banner for autocapture filters",
+      "url": "https://github.com/PostHog/posthog/pull/53855",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-19T08:32:44Z",
+      "createdAt": "2026-04-09T12:20:20Z",
+      "additions": 1437,
+      "deletions": 139,
+      "changedFiles": 12,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--autocapture-with-save-as-action--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--autocapture-with-save-as-action--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilter.stories.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/ActionFilterRow.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/SaveAsActionBanner.test.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/SaveAsActionBanner.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/saveAsActionLogic.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/saveAsActionUtils.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/saveAsActionUtils.ts"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/testHelpers.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-14T10:04:33Z",
+          "author": {
+            "__typename": "User",
+            "login": "thmsobrmlr"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-14T10:02:45Z",
+          "author": {
+            "__typename": "User",
+            "login": "gesh"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

@@ -1,0 +1,1066 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-04-04",
+  "fetchedAt": "2026-05-10T07:52:09Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 24,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4592,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 53393,
+      "title": "chore(endpoints): add updated_at field",
+      "url": "https://github.com/PostHog/posthog/pull/53393",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-04-04T23:43:04Z",
+      "createdAt": "2026-04-04T22:33:18Z",
+      "additions": 36,
+      "deletions": 5,
+      "changedFiles": 7,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "products/endpoints/backend/api.py"
+        },
+        {
+          "path": "products/endpoints/backend/migrations/0024_endpointversion_updated_at.py"
+        },
+        {
+          "path": "products/endpoints/backend/migrations/max_migration.txt"
+        },
+        {
+          "path": "products/endpoints/backend/models.py"
+        },
+        {
+          "path": "products/endpoints/backend/serializers.py"
+        },
+        {
+          "path": "products/endpoints/frontend/generated/api.schemas.ts"
+        },
+        {
+          "path": "services/mcp/src/api/generated.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-04T22:56:49Z",
+          "author": {
+            "__typename": "User",
+            "login": "MattPua"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53392,
+      "title": "chore: update next for cve in hedgebox",
+      "url": "https://github.com/PostHog/posthog/pull/53392",
+      "author": {
+        "__typename": "User",
+        "login": "andrewjmcgehee"
+      },
+      "mergedAt": "2026-04-04T21:28:31Z",
+      "createdAt": "2026-04-04T21:18:50Z",
+      "additions": 63,
+      "deletions": 68,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "tools/hedgebox-dummy/package.json"
+        },
+        {
+          "path": "tools/hedgebox-dummy/pnpm-lock.yaml"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-04T21:23:19Z",
+          "author": {
+            "__typename": "User",
+            "login": "pauldambra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53386,
+      "title": "fix: remove broken add_latest_means_not_initial from property search",
+      "url": "https://github.com/PostHog/posthog/pull/53386",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-04T19:46:10Z",
+      "createdAt": "2026-04-04T19:22:58Z",
+      "additions": 64,
+      "deletions": 27,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/api/test/test_property_definition.py"
+        },
+        {
+          "path": "posthog/taxonomy/property_definition_api.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53385,
+      "title": "fix(activity): saving data tables fails when project has group types",
+      "url": "https://github.com/PostHog/posthog/pull/53385",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-04T19:58:54Z",
+      "createdAt": "2026-04-04T18:29:53Z",
+      "additions": 9,
+      "deletions": 20,
+      "changedFiles": 3,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/models/groupsModel.ts"
+        },
+        {
+          "path": "frontend/src/queries/nodes/EventsNode/EventPropertyFilters.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/activity/explore/eventsSceneLogic.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53383,
+      "title": "fix: prevent 404 on log_entry property values and fix visited_page URL",
+      "url": "https://github.com/PostHog/posthog/pull/53383",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-04T18:07:21Z",
+      "createdAt": "2026-04-04T17:38:29Z",
+      "additions": 59,
+      "deletions": 1,
+      "changedFiles": 3,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/taxonomicFilterLogic.tsx"
+        },
+        {
+          "path": "frontend/src/models/propertyDefinitionsModel.test.ts"
+        },
+        {
+          "path": "frontend/src/models/propertyDefinitionsModel.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53380,
+      "title": "feat: add proper d3 stacking for hog-charts area charts",
+      "url": "https://github.com/PostHog/posthog/pull/53380",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-04T16:21:57Z",
+      "createdAt": "2026-04-04T15:41:22Z",
+      "additions": 210,
+      "deletions": 51,
+      "changedFiles": 5,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/hog-charts/__tests__/canvas-renderer.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/__tests__/scales.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/charts/LineChart.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/canvas-renderer.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/scales.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53378,
+      "title": "feat(llma): add diff-based edits to prompt publish API",
+      "url": "https://github.com/PostHog/posthog/pull/53378",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-04T15:49:18Z",
+      "createdAt": "2026-04-04T14:29:44Z",
+      "additions": 336,
+      "deletions": 17,
+      "changedFiles": 13,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/api/llm_prompt.py"
+        },
+        {
+          "path": "posthog/api/llm_prompt_serializers.py"
+        },
+        {
+          "path": "posthog/api/services/llm_prompt.py"
+        },
+        {
+          "path": "posthog/api/test/test_llm_prompt.py"
+        },
+        {
+          "path": "products/llm_analytics/frontend/generated/api.schemas.ts"
+        },
+        {
+          "path": "products/llm_analytics/mcp/prompts.yaml"
+        },
+        {
+          "path": "products/llm_analytics/skills/skills-store/SKILL.md"
+        },
+        {
+          "path": "services/mcp/schema/generated-tool-definitions.json"
+        },
+        {
+          "path": "services/mcp/schema/tool-definitions-all.json"
+        },
+        {
+          "path": "services/mcp/src/api/generated.ts"
+        },
+        {
+          "path": "services/mcp/src/generated/prompts/api.ts"
+        },
+        {
+          "path": "services/mcp/src/tools/generated/prompts.ts"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/common/prompt-update.json"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 8
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53377,
+      "title": "chore: convert Replay to standard options-based taxonomic group",
+      "url": "https://github.com/PostHog/posthog/pull/53377",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-04T15:34:51Z",
+      "createdAt": "2026-04-04T14:23:07Z",
+      "additions": 31,
+      "deletions": 126,
+      "changedFiles": 3,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/taxonomicFilterLogic.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/types.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/filters/ReplayTaxonomicFilters.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53376,
+      "title": "chore: add RTL tests for Replay taxonomic filter group selection",
+      "url": "https://github.com/PostHog/posthog/pull/53376",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-04T15:08:33Z",
+      "createdAt": "2026-04-04T14:23:05Z",
+      "additions": 31,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilter.test.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53375,
+      "title": "feat: add suggested filters to activity page event name picker",
+      "url": "https://github.com/PostHog/posthog/pull/53375",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-04T14:47:13Z",
+      "createdAt": "2026-04-04T14:23:03Z",
+      "additions": 4,
+      "deletions": 1,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/queries/nodes/EventsNode/EventName.tsx"
+        },
+        {
+          "path": "products/actions/frontend/components/EventName.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53369,
+      "title": "feat(hog-charts): use floating-ui for tooltip positioning",
+      "url": "https://github.com/PostHog/posthog/pull/53369",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-04T22:21:09Z",
+      "createdAt": "2026-04-04T12:05:43Z",
+      "additions": 43,
+      "deletions": 29,
+      "changedFiles": 3,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/hog-charts/charts/LineChart.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/Chart.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/overlays/Tooltip.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53367,
+      "title": "feat(llma): add skills-store skill for discovering shared team prompts",
+      "url": "https://github.com/PostHog/posthog/pull/53367",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-04T10:34:40Z",
+      "createdAt": "2026-04-04T10:05:07Z",
+      "additions": 102,
+      "deletions": 0,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "products/llm_analytics/skills/README.md"
+        },
+        {
+          "path": "products/llm_analytics/skills/skills-store/SKILL.md"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53366,
+      "title": "chore: remove useVerticalLayout prop from TaxonomicFilter",
+      "url": "https://github.com/PostHog/posthog/pull/53366",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-04T15:36:27Z",
+      "createdAt": "2026-04-04T09:51:44Z",
+      "additions": 22,
+      "deletions": 126,
+      "changedFiles": 35,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--actions--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--actions--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--autocapture-context-promotes-elements--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--autocapture-context-promotes-elements--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--events-free--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--events-free--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--events-premium--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--events-premium--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--numerical-properties--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--numerical-properties--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--promoted-groups-are-reordered--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--promoted-groups-are-reordered--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--properties--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--properties--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--six-groups-default-layout--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--six-groups-default-layout--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-five-recents-with-truncation--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-five-recents-with-truncation--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-four-recents--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-four-recents--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-no-recents--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-no-recents--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-one-recent--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-one-recent--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--three-groups-default-layout--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--three-groups-default-layout--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/InfiniteSelectResults.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilter.stories.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilter.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/components/IssueFilters/FilterGroup.tsx"
+        },
+        {
+          "path": "products/logs/frontend/components/LogsAlerting/LogsAlertForm.tsx"
+        },
+        {
+          "path": "products/logs/frontend/components/LogsViewer/Filters/FilterGroup.tsx"
+        },
+        {
+          "path": "products/logs/frontend/components/LogsViewer/Filters/LogsFilterBar/LogsFilterBar.tsx"
+        },
+        {
+          "path": "products/tracing/frontend/TracingFilterBar.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-04T15:34:42Z",
+          "author": {
+            "__typename": "User",
+            "login": "veryayskiy"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53365,
+      "title": "chore: add taxonomic filter layout stories for 3 and 6 group configs",
+      "url": "https://github.com/PostHog/posthog/pull/53365",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-04T12:48:12Z",
+      "createdAt": "2026-04-04T09:51:42Z",
+      "additions": 61,
+      "deletions": 78,
+      "changedFiles": 6,
+      "labels": [
+        "stamphog",
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--six-groups-default-layout--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--six-groups-default-layout--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--three-groups-default-layout--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--three-groups-default-layout--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilter.stories.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53361,
+      "title": "chore(experiments): restore missing test.",
+      "url": "https://github.com/PostHog/posthog/pull/53361",
+      "author": {
+        "__typename": "User",
+        "login": "rodrigoi"
+      },
+      "mergedAt": "2026-04-04T05:43:30Z",
+      "createdAt": "2026-04-04T05:06:31Z",
+      "additions": 298,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "ee/clickhouse/views/test/test_experiments_action_names.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53353,
+      "title": "fix(replay): smaller loading hedgehog",
+      "url": "https://github.com/PostHog/posthog/pull/53353",
+      "author": {
+        "__typename": "User",
+        "login": "ksvat"
+      },
+      "mergedAt": "2026-04-04T20:19:09Z",
+      "createdAt": "2026-04-03T22:47:35Z",
+      "additions": 1,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/SessionRecordingsPlaylist.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-03T23:09:27Z",
+          "author": {
+            "__typename": "User",
+            "login": "adamleithp"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-03T22:54:01Z",
+          "author": {
+            "__typename": "User",
+            "login": "pauldambra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53340,
+      "title": "feat: pinning in TaxonomicFilter",
+      "url": "https://github.com/PostHog/posthog/pull/53340",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-04T10:38:41Z",
+      "createdAt": "2026-04-03T18:40:03Z",
+      "additions": 874,
+      "deletions": 273,
+      "changedFiles": 60,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--action--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--action--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--event--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--event--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--property--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--property--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--with-markdown-description--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--with-markdown-description--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--without-description--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--without-description--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--without-timestamps--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-definition-popover--without-timestamps--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--actions--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--actions--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--autocapture-context-promotes-elements--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--autocapture-context-promotes-elements--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--columnar--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--columnar--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--events-free--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--events-free--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--events-premium--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--events-premium--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--force-columnar--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--force-columnar--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--force-non-columnar--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--force-non-columnar--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--numerical-properties--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--numerical-properties--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--promoted-groups-are-reordered--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--promoted-groups-are-reordered--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--properties--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--properties--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-five-recents-with-truncation--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-five-recents-with-truncation--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-four-recents--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-four-recents--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-no-recents--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-no-recents--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-one-recent--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-taxonomic-filter--suggested-filters-one-recent--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/components/DefinitionPopover/DefinitionPopover.scss"
+        },
+        {
+          "path": "frontend/src/lib/components/DefinitionPopover/DefinitionPopover.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/DefinitionPopover/DefinitionPopoverContents.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/InfiniteList.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilter.test.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilterEmptyState.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilterPinning.test.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/infiniteListLogic.ts"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/recentTaxonomicFiltersLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 9
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-04T10:27:36Z",
+          "author": {
+            "__typename": "User",
+            "login": "sampennington"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53309,
+      "title": "chore(insights): add unit tests for hog-charts canvas renderer gap handling",
+      "url": "https://github.com/PostHog/posthog/pull/53309",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-04T12:13:20Z",
+      "createdAt": "2026-04-03T11:40:10Z",
+      "additions": 143,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/hog-charts/__tests__/canvas-renderer.test.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53308,
+      "title": "chore(insights): add unit tests for hog-charts scales and interaction",
+      "url": "https://github.com/PostHog/posthog/pull/53308",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-04T13:12:18Z",
+      "createdAt": "2026-04-03T11:40:05Z",
+      "additions": 474,
+      "deletions": 0,
+      "changedFiles": 3,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/hog-charts/__tests__/interaction.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/__tests__/scales.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/test-helpers.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53304,
+      "title": "feat(insights): improve funnels UI in simple editor experiment",
+      "url": "https://github.com/PostHog/posthog/pull/53304",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-04T13:21:51Z",
+      "createdAt": "2026-04-03T11:24:54Z",
+      "additions": 53,
+      "deletions": 22,
+      "changedFiles": 7,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/queries/nodes/InsightViz/EditorFilterGroupTile.tsx"
+        },
+        {
+          "path": "frontend/src/queries/nodes/InsightViz/EditorFilters.tsx"
+        },
+        {
+          "path": "frontend/src/queries/nodes/InsightViz/InsightViz.scss"
+        },
+        {
+          "path": "frontend/src/queries/nodes/InsightViz/PropertyGroupFilters/PropertyGroupFilters.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/EditorFilters/FunnelsQuerySteps.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/views/Funnels/FunnelConversionWindowFilter.tsx"
+        },
+        {
+          "path": "frontend/src/types.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51122,
+      "title": "feat(replay): disable summarize button on home page when no filters set",
+      "url": "https://github.com/PostHog/posthog/pull/51122",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-04T21:44:20Z",
+      "createdAt": "2026-03-16T12:22:54Z",
+      "additions": 101,
+      "deletions": 4,
+      "changedFiles": 4,
+      "labels": [
+        "stale",
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/Playlist.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/SessionRecordingsPlaylist.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/sessionRecordingsPlaylistLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/sessionRecordingsPlaylistLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-27T11:13:48Z",
+          "author": {
+            "__typename": "User",
+            "login": "TueHaulund"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

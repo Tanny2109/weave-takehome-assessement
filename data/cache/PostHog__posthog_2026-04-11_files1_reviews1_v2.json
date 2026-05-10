@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-04-11",
+  "fetchedAt": "2026-05-10T07:52:55Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 7,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4552,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 54179,
+      "title": "fix(llma): add tooltips to generations input/output columns",
+      "url": "https://github.com/PostHog/posthog/pull/54179",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-11T21:27:53Z",
+      "createdAt": "2026-04-11T21:11:16Z",
+      "additions": 16,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "products/llm_analytics/frontend/LLMAnalyticsScene.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 54157,
+      "title": "feat(llma): generalize trace input/output cols with lazy-loaded messages",
+      "url": "https://github.com/PostHog/posthog/pull/54157",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-11T21:01:45Z",
+      "createdAt": "2026-04-11T14:25:28Z",
+      "additions": 447,
+      "deletions": 16,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "products/llm_analytics/frontend/LLMAnalyticsTracesScene.tsx"
+        },
+        {
+          "path": "products/llm_analytics/frontend/traceMessagesLazyLoaderLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 10
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 54154,
+      "title": "chore(dev): Expand PostHog analytics properties for PR reviews",
+      "url": "https://github.com/PostHog/posthog/pull/54154",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-11T17:17:18Z",
+      "createdAt": "2026-04-11T09:56:36Z",
+      "additions": 24,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "tools/pr-approval-agent/reviewer.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-11T17:17:15Z",
+          "author": {
+            "__typename": "User",
+            "login": "Piccirello"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 54073,
+      "title": "chore(modeling): only preempt cancel self saved query",
+      "url": "https://github.com/PostHog/posthog/pull/54073",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-04-11T14:20:00Z",
+      "createdAt": "2026-04-10T13:28:41Z",
+      "additions": 89,
+      "deletions": 38,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/temporal/data_modeling/run_workflow.py"
+        },
+        {
+          "path": "posthog/temporal/tests/data_modeling/test_run_workflow.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-10T16:43:13Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewjmcgehee"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53621,
+      "title": "feat(endpoints): make insight-based results consistent mat vs non-mat",
+      "url": "https://github.com/PostHog/posthog/pull/53621",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-04-11T14:51:20Z",
+      "createdAt": "2026-04-07T20:44:13Z",
+      "additions": 764,
+      "deletions": 2,
+      "changedFiles": 9,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/hogql_queries/insights/trends/trends_query_runner.py"
+        },
+        {
+          "path": "posthog/hogql_queries/utils/query_date_range.py"
+        },
+        {
+          "path": "posthog/hogql_queries/utils/test/test_query_date_range.py"
+        },
+        {
+          "path": "products/endpoints/backend/api.py"
+        },
+        {
+          "path": "products/endpoints/backend/insight_transformers.py"
+        },
+        {
+          "path": "products/endpoints/backend/materialization.py"
+        },
+        {
+          "path": "products/endpoints/backend/models.py"
+        },
+        {
+          "path": "products/endpoints/backend/tests/test_endpoint_materialization.py"
+        },
+        {
+          "path": "products/endpoints/backend/tests/test_insight_response_parity.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-10T16:39:29Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewjmcgehee"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53422,
+      "title": "test(trends): hog-charts integration tests with real d3 rendering",
+      "url": "https://github.com/PostHog/posthog/pull/53422",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-11T13:12:11Z",
+      "createdAt": "2026-04-06T09:11:20Z",
+      "additions": 335,
+      "deletions": 28,
+      "changedFiles": 14,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/Chart.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/test-helpers.ts"
+        },
+        {
+          "path": "frontend/src/scenes/insights/views/LineGraph/LineGraph.test.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/trends/Trends.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/trends/viz/TrendsLineChartD3.test.tsx"
+        },
+        {
+          "path": "frontend/src/test/insight-testing/README.md"
+        },
+        {
+          "path": "frontend/src/test/insight-testing/index.ts"
+        },
+        {
+          "path": "frontend/src/test/insight-testing/interactions.ts"
+        },
+        {
+          "path": "frontend/src/test/insight-testing/mocks.ts"
+        },
+        {
+          "path": "frontend/src/test/insight-testing/render-insight.test.tsx"
+        },
+        {
+          "path": "frontend/src/test/insight-testing/render-insight.tsx"
+        },
+        {
+          "path": "frontend/src/test/insight-testing/test-data.ts"
+        },
+        {
+          "path": "frontend/src/test/insight-testing/tooltip-helpers.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 20
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

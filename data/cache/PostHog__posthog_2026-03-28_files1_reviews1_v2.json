@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-03-28",
+  "fetchedAt": "2026-05-10T07:51:27Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 9,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4636,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 52656,
+      "title": "chore(error-tracking): preserve partition key on overflow",
+      "url": "https://github.com/PostHog/posthog/pull/52656",
+      "author": {
+        "__typename": "User",
+        "login": "z0br0wn"
+      },
+      "mergedAt": "2026-03-28T20:29:00Z",
+      "createdAt": "2026-03-28T14:11:51Z",
+      "additions": 2,
+      "deletions": 2,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "nodejs/src/ingestion/error-tracking/error-tracking-pipeline.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52654,
+      "title": "fix(nav): remove shortcuts from ai first my apps",
+      "url": "https://github.com/PostHog/posthog/pull/52654",
+      "author": {
+        "__typename": "User",
+        "login": "adamleithp"
+      },
+      "mergedAt": "2026-03-28T12:25:55Z",
+      "createdAt": "2026-03-28T08:24:21Z",
+      "additions": 4,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/layout/panel-layout/ProjectTree/projectTreeDataLogic.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-28T12:25:46Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52648,
+      "title": "feat(flags): add sent_at delta metric for client-to-server transit time",
+      "url": "https://github.com/PostHog/posthog/pull/52648",
+      "author": {
+        "__typename": "User",
+        "login": "haacked"
+      },
+      "mergedAt": "2026-03-28T22:36:25Z",
+      "createdAt": "2026-03-27T23:25:56Z",
+      "additions": 58,
+      "deletions": 0,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "rust/feature-flags/src/api/endpoint.rs"
+        },
+        {
+          "path": "rust/feature-flags/src/handler/canonical_log.rs"
+        },
+        {
+          "path": "rust/feature-flags/src/metrics/consts.rs"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-28T01:50:58Z",
+          "author": {
+            "__typename": "User",
+            "login": "patricio-posthog"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52635,
+      "title": "fix(feature-flags): simplify variant ID generation in feature flag form",
+      "url": "https://github.com/PostHog/posthog/pull/52635",
+      "author": {
+        "__typename": "User",
+        "login": "fercgomes"
+      },
+      "mergedAt": "2026-03-28T00:09:16Z",
+      "createdAt": "2026-03-27T20:30:35Z",
+      "additions": 8,
+      "deletions": 12,
+      "changedFiles": 1,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/feature-flags/FeatureFlagForm.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-27T21:58:14Z",
+          "author": {
+            "__typename": "User",
+            "login": "dmarticus"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-27T20:42:21Z",
+          "author": {
+            "__typename": "User",
+            "login": "gustavohstrassburger"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52632,
+      "title": "feat(onboarding): allow multiple product selection experiment",
+      "url": "https://github.com/PostHog/posthog/pull/52632",
+      "author": {
+        "__typename": "User",
+        "login": "fercgomes"
+      },
+      "mergedAt": "2026-03-28T18:43:27Z",
+      "createdAt": "2026-03-27T20:19:52Z",
+      "additions": 462,
+      "deletions": 361,
+      "changedFiles": 8,
+      "labels": [
+        "skip-inkeep-docs"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/onboarding/productSelection/ProductSelection.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/onboarding/productSelection/productSelectionLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/onboarding/productSelection/variants/ProductCarousel.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/onboarding/productSelection/variants/legacy/LegacyProductSelection.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/onboarding/productSelection/variants/multiproduct/MultiproductProductSelection.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/onboarding/productSelection/variants/spotlight/SpotlightProductSelection.scss"
+        },
+        {
+          "path": "frontend/src/scenes/onboarding/productSelection/variants/spotlight/SpotlightProductSelection.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-28T18:42:42Z",
+          "author": {
+            "__typename": "User",
+            "login": "adboio"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52598,
+      "title": "chore(modeling): add refresh jobs button",
+      "url": "https://github.com/PostHog/posthog/pull/52598",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-03-28T09:09:42Z",
+      "createdAt": "2026-03-27T17:25:10Z",
+      "additions": 23,
+      "deletions": 7,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/scenes/data-warehouse/editor/output-pane-tabs/QueryInfo.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/data-warehouse/editor/output-pane-tabs/infoTabLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-27T17:54:55Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewjmcgehee"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52409,
+      "title": "feat: ai first homepage extended",
+      "url": "https://github.com/PostHog/posthog/pull/52409",
+      "author": {
+        "__typename": "User",
+        "login": "adamleithp"
+      },
+      "mergedAt": "2026-03-28T12:59:32Z",
+      "createdAt": "2026-03-26T12:23:32Z",
+      "additions": 527,
+      "deletions": 192,
+      "changedFiles": 3,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/ui/Button/ButtonPrimitives.scss"
+        },
+        {
+          "path": "frontend/src/scenes/project-homepage/ai-first/HomepageInput.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/project-homepage/ai-first/aiFirstHomepageLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 11
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-26T14:19:24Z",
+          "author": {
+            "__typename": "User",
+            "login": "MattPua"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 51402,
+      "title": "fix: inner limit",
+      "url": "https://github.com/PostHog/posthog/pull/51402",
+      "author": {
+        "__typename": "User",
+        "login": "aspicer"
+      },
+      "mergedAt": "2026-03-28T06:59:03Z",
+      "createdAt": "2026-03-17T21:49:04Z",
+      "additions": 264,
+      "deletions": 79,
+      "changedFiles": 11,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/hogql/database/schema/persons.py"
+        },
+        {
+          "path": "posthog/hogql/database/schema/test/__snapshots__/test_persons.ambr"
+        },
+        {
+          "path": "posthog/hogql/database/schema/test/__snapshots__/test_persons_revenue_analytics.ambr"
+        },
+        {
+          "path": "posthog/hogql/database/schema/test/test_persons.py"
+        },
+        {
+          "path": "posthog/hogql/functions/test/test_cohort.py"
+        },
+        {
+          "path": "posthog/hogql_queries/ai/test/__snapshots__/test_actors_property_taxonomy_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_gross_revenue_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_metrics_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_mrr_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_overview_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_top_customers_query_runner.ambr"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-25T10:19:23Z",
+          "author": {
+            "__typename": "User",
+            "login": "robbie-c"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-24T14:48:47Z",
+          "author": {
+            "__typename": "User",
+            "login": "arthurdedeus"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-24T14:04:18Z",
+          "author": {
+            "__typename": "User",
+            "login": "Gilbert09"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-18T13:20:57Z",
+          "author": {
+            "__typename": "User",
+            "login": "gustavohstrassburger"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50581,
+      "title": "fix: refresh instead of params",
+      "url": "https://github.com/PostHog/posthog/pull/50581",
+      "author": {
+        "__typename": "User",
+        "login": "aspicer"
+      },
+      "mergedAt": "2026-03-28T07:26:32Z",
+      "createdAt": "2026-03-10T23:45:21Z",
+      "additions": 167,
+      "deletions": 40,
+      "changedFiles": 8,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/PropertyFilters/components/PropertyValue.tsx"
+        },
+        {
+          "path": "frontend/src/models/propertyDefinitionsModel.test.ts"
+        },
+        {
+          "path": "frontend/src/models/propertyDefinitionsModel.ts"
+        },
+        {
+          "path": "posthog/api/event.py"
+        },
+        {
+          "path": "posthog/api/person.py"
+        },
+        {
+          "path": "posthog/api/test/test_event.py"
+        },
+        {
+          "path": "posthog/api/test/test_person.py"
+        },
+        {
+          "path": "posthog/hogql_queries/test/test_property_values_query_runner.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 14
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-11T18:07:45Z",
+          "author": {
+            "__typename": "User",
+            "login": "raquelmsmith"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-03-08",
+  "fetchedAt": "2026-05-10T07:48:31Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 4,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4816,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 50292,
+      "title": "fix: show selected config sub page after refresh",
+      "url": "https://github.com/PostHog/posthog/pull/50292",
+      "author": {
+        "__typename": "User",
+        "login": "ablaszkiewicz"
+      },
+      "mergedAt": "2026-03-08T19:27:39Z",
+      "createdAt": "2026-03-08T10:31:41Z",
+      "additions": 36,
+      "deletions": 4,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingConfigurationScene/ErrorTrackingConfigurationScene.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/errorTrackingSceneLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-08T16:39:32Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewm4894"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50286,
+      "title": "fix(devex): Lower priority of corepack to fix pnpm collision issue",
+      "url": "https://github.com/PostHog/posthog/pull/50286",
+      "author": {
+        "__typename": "User",
+        "login": "gantoine"
+      },
+      "mergedAt": "2026-03-08T02:28:54Z",
+      "createdAt": "2026-03-08T02:18:47Z",
+      "additions": 3,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": ".flox/env/manifest.toml"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-08T02:25:02Z",
+          "author": {
+            "__typename": "User",
+            "login": "fercgomes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 50090,
+      "title": "chore(replay): remove Postgres dependencies for recording deletion and dead storage paths",
+      "url": "https://github.com/PostHog/posthog/pull/50090",
+      "author": {
+        "__typename": "User",
+        "login": "TueHaulund"
+      },
+      "mergedAt": "2026-03-08T22:29:33Z",
+      "createdAt": "2026-03-05T20:58:11Z",
+      "additions": 956,
+      "deletions": 1120,
+      "changedFiles": 37,
+      "labels": [],
+      "files": [
+        {
+          "path": "ee/clickhouse/queries/funnels/test/__snapshots__/test_funnel_correlations_persons.ambr"
+        },
+        {
+          "path": "frontend/src/lib/api.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/deletedRecordingsLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/deletedRecordingsLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/sessionRecordingPlayerLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/sessionRecordingPlayerLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/Playlist.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/SessionRecordingsPlaylist.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/SessionRecordingsPlaylistSettings.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/sessionRecordingsPlaylistLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/sessionRecordingsPlaylistLogic.ts"
+        },
+        {
+          "path": "posthog/api/sharing.py"
+        },
+        {
+          "path": "posthog/api/test/__snapshots__/test_persons_trends.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/funnels/test/__snapshots__/test_funnel_correlation.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/funnels/test/__snapshots__/test_funnel_correlation_actors.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/funnels/test/__snapshots__/test_funnel_persons.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/funnels/test/__snapshots__/test_funnel_strict_persons.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/funnels/test/__snapshots__/test_funnel_trends_actors.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/test/__snapshots__/test_paths_query_runner_ee.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/trends/test/__snapshots__/test_trends.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/utils/recordings_helper.py"
+        },
+        {
+          "path": "posthog/management/commands/delete_session_recordings.py"
+        },
+        {
+          "path": "posthog/management/commands/restore_session_recording_keys.py"
+        },
+        {
+          "path": "posthog/management/commands/test/test_delete_session_recordings.py"
+        },
+        {
+          "path": "posthog/management/commands/test/test_restore_session_recording_keys.py"
+        },
+        {
+          "path": "posthog/queries/actor_base_query.py"
+        },
+        {
+          "path": "posthog/queries/funnels/test/__snapshots__/test_funnel_persons.ambr"
+        },
+        {
+          "path": "posthog/queries/funnels/test/__snapshots__/test_funnel_strict_persons.ambr"
+        },
+        {
+          "path": "posthog/queries/funnels/test/__snapshots__/test_funnel_trends_persons.ambr"
+        },
+        {
+          "path": "posthog/queries/funnels/test/__snapshots__/test_funnel_unordered_persons.ambr"
+        },
+        {
+          "path": "posthog/queries/trends/test/__snapshots__/test_person.ambr"
+        },
+        {
+          "path": "posthog/session_recordings/models/session_recording.py"
+        },
+        {
+          "path": "posthog/session_recordings/session_recording_api.py"
+        },
+        {
+          "path": "posthog/session_recordings/test/__snapshots__/test_session_recordings.ambr"
+        },
+        {
+          "path": "posthog/session_recordings/test/test_session_recording_access_control.py"
+        },
+        {
+          "path": "posthog/session_recordings/test/test_session_recording_snapshots_api_blob_v2.py"
+        },
+        {
+          "path": "posthog/session_recordings/test/test_session_recordings.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-06T16:39:10Z",
+          "author": {
+            "__typename": "User",
+            "login": "fasyy612"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

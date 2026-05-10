@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-05-09",
+  "fetchedAt": "2026-05-10T07:56:33Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 12,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4364,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 58219,
+      "title": "chore(docs): add Django transaction.atomic guidance to AGENTS.md",
+      "url": "https://github.com/PostHog/posthog/pull/58219",
+      "author": {
+        "__typename": "User",
+        "login": "webjunkie"
+      },
+      "mergedAt": "2026-05-09T13:06:18Z",
+      "createdAt": "2026-05-09T10:42:21Z",
+      "additions": 1,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "AGENTS.md"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 58217,
+      "title": "fix(caching): cache empty active-teams result to avoid repeated SELECT",
+      "url": "https://github.com/PostHog/posthog/pull/58217",
+      "author": {
+        "__typename": "User",
+        "login": "robbie-c"
+      },
+      "mergedAt": "2026-05-09T10:31:46Z",
+      "createdAt": "2026-05-09T08:52:48Z",
+      "additions": 90,
+      "deletions": 21,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/caching/test/test_caching_utils.py"
+        },
+        {
+          "path": "posthog/caching/utils.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 58203,
+      "title": "feat(replay-vision): add CRUD API for lenses and observations",
+      "url": "https://github.com/PostHog/posthog/pull/58203",
+      "author": {
+        "__typename": "User",
+        "login": "TueHaulund"
+      },
+      "mergedAt": "2026-05-09T16:22:51Z",
+      "createdAt": "2026-05-08T21:19:25Z",
+      "additions": 1929,
+      "deletions": 65,
+      "changedFiles": 24,
+      "labels": [],
+      "files": [
+        {
+          "path": ".semgrep/rules/idor-team-scoped-models.yaml"
+        },
+        {
+          "path": "frontend/src/lib/scopes.tsx"
+        },
+        {
+          "path": "frontend/src/types.ts"
+        },
+        {
+          "path": "posthog/api/__init__.py"
+        },
+        {
+          "path": "posthog/rbac/user_access_control.py"
+        },
+        {
+          "path": "posthog/scopes.py"
+        },
+        {
+          "path": "posthog/settings/web.py"
+        },
+        {
+          "path": "products/replay_vision/README.md"
+        },
+        {
+          "path": "products/replay_vision/backend/admin.py"
+        },
+        {
+          "path": "products/replay_vision/backend/api/__init__.py"
+        },
+        {
+          "path": "products/replay_vision/backend/api/lenses.py"
+        },
+        {
+          "path": "products/replay_vision/backend/api/observations.py"
+        },
+        {
+          "path": "products/replay_vision/backend/feature_flag.py"
+        },
+        {
+          "path": "products/replay_vision/backend/migrations/0002_rename_replaylensobservation_replayobservation_and_more.py"
+        },
+        {
+          "path": "products/replay_vision/backend/migrations/max_migration.txt"
+        },
+        {
+          "path": "products/replay_vision/backend/models/__init__.py"
+        },
+        {
+          "path": "products/replay_vision/backend/models/replay_lens.py"
+        },
+        {
+          "path": "products/replay_vision/backend/models/replay_observation.py"
+        },
+        {
+          "path": "products/replay_vision/backend/tests/test_api.py"
+        },
+        {
+          "path": "products/replay_vision/backend/tests/test_models.py"
+        },
+        {
+          "path": "products/replay_vision/frontend/generated/api.schemas.ts"
+        },
+        {
+          "path": "products/replay_vision/frontend/generated/api.ts"
+        },
+        {
+          "path": "products/replay_vision/frontend/generated/api.zod.ts"
+        },
+        {
+          "path": "services/mcp/src/api/generated.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-05-09T10:06:09Z",
+          "author": {
+            "__typename": "User",
+            "login": "fasyy612"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 58195,
+      "title": "chore(llma): improve trace skill session URL handling",
+      "url": "https://github.com/PostHog/posthog/pull/58195",
+      "author": {
+        "__typename": "User",
+        "login": "Radu-Raicea"
+      },
+      "mergedAt": "2026-05-09T01:00:54Z",
+      "createdAt": "2026-05-08T20:44:30Z",
+      "additions": 89,
+      "deletions": 25,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/llm_analytics/skills/exploring-llm-traces/SKILL.md"
+        },
+        {
+          "path": "products/llm_analytics/skills/exploring-llm-traces/scripts/print_summary.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-05-08T21:07:51Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewm4894"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 58192,
+      "title": "fix(hog-charts): center value labels on grouped bars",
+      "url": "https://github.com/PostHog/posthog/pull/58192",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-05-09T05:39:29Z",
+      "createdAt": "2026-05-08T20:19:54Z",
+      "additions": 40,
+      "deletions": 3,
+      "changedFiles": 3,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/overlays/ValueLabels.test.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/overlays/ValueLabels.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 58169,
+      "title": "feat(dags): add max_batches knob to get_all_team_ids_op",
+      "url": "https://github.com/PostHog/posthog/pull/58169",
+      "author": {
+        "__typename": "User",
+        "login": "robbie-c"
+      },
+      "mergedAt": "2026-05-09T07:05:33Z",
+      "createdAt": "2026-05-08T17:49:06Z",
+      "additions": 58,
+      "deletions": 0,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/dags/common/ops.py"
+        },
+        {
+          "path": "posthog/dags/tests/test_common_ops.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 58168,
+      "title": "fix(llma): prefix bedrock model id with bedrock/ for litellm",
+      "url": "https://github.com/PostHog/posthog/pull/58168",
+      "author": {
+        "__typename": "User",
+        "login": "joshsny"
+      },
+      "mergedAt": "2026-05-09T08:00:53Z",
+      "createdAt": "2026-05-08T17:34:22Z",
+      "additions": 45,
+      "deletions": 4,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "services/llm-gateway/src/llm_gateway/api/anthropic.py"
+        },
+        {
+          "path": "services/llm-gateway/tests/test_bedrock.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-05-09T07:33:44Z",
+          "author": {
+            "__typename": "User",
+            "login": "richardsolomou"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 58164,
+      "title": "fix(mcp): gate get_more_tools registration on single-exec mode",
+      "url": "https://github.com/PostHog/posthog/pull/58164",
+      "author": {
+        "__typename": "User",
+        "login": "skoob13"
+      },
+      "mergedAt": "2026-05-09T10:42:10Z",
+      "createdAt": "2026-05-08T17:14:09Z",
+      "additions": 50,
+      "deletions": 8,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "services/mcp/src/lib/posthog-mcp-analytics.ts"
+        },
+        {
+          "path": "services/mcp/src/mcp.ts"
+        },
+        {
+          "path": "services/mcp/tests/unit/posthog-mcp-analytics.test.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-05-09T10:42:07Z",
+          "author": {
+            "__typename": "User",
+            "login": "fasyy612"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 58077,
+      "title": "feat(phrocs): add hotkey to restart all failed processes",
+      "url": "https://github.com/PostHog/posthog/pull/58077",
+      "author": {
+        "__typename": "User",
+        "login": "arnaudhillen"
+      },
+      "mergedAt": "2026-05-09T19:07:23Z",
+      "createdAt": "2026-05-07T23:34:28Z",
+      "additions": 316,
+      "deletions": 34,
+      "changedFiles": 5,
+      "labels": [],
+      "files": [
+        {
+          "path": "tools/phrocs/README.md"
+        },
+        {
+          "path": "tools/phrocs/internal/tui/app.go"
+        },
+        {
+          "path": "tools/phrocs/internal/tui/keymap.go"
+        },
+        {
+          "path": "tools/phrocs/internal/tui/keys.go"
+        },
+        {
+          "path": "tools/phrocs/internal/tui/restart_failed_test.go"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 11
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-05-09T19:07:20Z",
+          "author": {
+            "__typename": "User",
+            "login": "gantoine"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

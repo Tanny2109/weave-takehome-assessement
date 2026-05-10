@@ -1,0 +1,4847 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-04-08",
+  "fetchedAt": "2026-05-10T07:52:35Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 2,
+  "issueCount": 114,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4572,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 53786,
+      "title": "chore(data-modeling): log preempted job details on cleanup",
+      "url": "https://github.com/PostHog/posthog/pull/53786",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-04-08T21:54:54Z",
+      "createdAt": "2026-04-08T19:34:58Z",
+      "additions": 41,
+      "deletions": 15,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/temporal/data_modeling/run_workflow.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T21:09:19Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewjmcgehee"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53785,
+      "title": "perf(web-analytics): move isNotNull(breakdown_value) from inner WHERE to outer HAVING",
+      "url": "https://github.com/PostHog/posthog/pull/53785",
+      "author": {
+        "__typename": "User",
+        "login": "lricoy"
+      },
+      "mergedAt": "2026-04-08T21:24:18Z",
+      "createdAt": "2026-04-08T19:27:07Z",
+      "additions": 292,
+      "deletions": 182,
+      "changedFiles": 7,
+      "labels": [
+        "performance",
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/hogql_queries/web_analytics/query_constants/stats_table_queries.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/stats_table.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/stats_table_pre_aggregated.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/__snapshots__/test_sample_web_analytics_queries.hogql.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/__snapshots__/test_web_stats_pre_aggregated.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/__snapshots__/test_web_stats_table.ambr"
+        },
+        {
+          "path": "posthog/models/web_preaggregated/__snapshots__/test_web_pre_aggregated_timezones.ambr"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 7
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T21:11:29Z",
+          "author": {
+            "__typename": "User",
+            "login": "jabahamondes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53780,
+      "title": "fix(insights): restore duplicate series option in simplified editor",
+      "url": "https://github.com/PostHog/posthog/pull/53780",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-08T20:14:46Z",
+      "createdAt": "2026-04-08T19:02:27Z",
+      "additions": 0,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/queries/nodes/InsightViz/TrendsSeries.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53775,
+      "title": "chore(replay): change copy on viewed/unviewed toggle",
+      "url": "https://github.com/PostHog/posthog/pull/53775",
+      "author": {
+        "__typename": "User",
+        "login": "ksvat"
+      },
+      "mergedAt": "2026-04-08T20:55:45Z",
+      "createdAt": "2026-04-08T18:31:48Z",
+      "additions": 26,
+      "deletions": 1,
+      "changedFiles": 17,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/replay-scenes-group--group-recording-tab-multiple-and-not-found--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-scenes-group--group-recording-tab-multiple-and-not-found--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-scenes-person--person-recording-tab-multiple-and-not-found--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-scenes-person--person-recording-tab-multiple-and-not-found--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-failure--not-found--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-failure--not-found--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-success--filters-expanded--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-success--filters-expanded--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-success--recent-recordings--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-success--recent-recordings--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-success--recent-recordings-empty--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-success--second-recording-in-list--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/replay-tabs-home-success--second-recording-in-list--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-notebooks--recordings-playlist--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-notebooks--recordings-playlist--light.png"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/playerSettingsLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/Playlist.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T18:33:06Z",
+          "author": {
+            "__typename": "User",
+            "login": "pauldambra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53772,
+      "title": "fix: remove duplicate _activate_billing_with_spt breaking SPT provisioning",
+      "url": "https://github.com/PostHog/posthog/pull/53772",
+      "author": {
+        "__typename": "User",
+        "login": "MattBro"
+      },
+      "mergedAt": "2026-04-08T20:40:44Z",
+      "createdAt": "2026-04-08T18:05:12Z",
+      "additions": 280,
+      "deletions": 257,
+      "changedFiles": 4,
+      "labels": [],
+      "files": [
+        {
+          "path": "ee/api/agentic_provisioning/test/test_services.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/test/test_update_service.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/views.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/__snapshots__/test_notable_changes.ambr"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T18:55:04Z",
+          "author": {
+            "__typename": "User",
+            "login": "gantoine"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53768,
+      "title": "docs: Update materialized columns handbook to use Dagster",
+      "url": "https://github.com/PostHog/posthog/pull/53768",
+      "author": {
+        "__typename": "User",
+        "login": "timgl"
+      },
+      "mergedAt": "2026-04-08T18:42:10Z",
+      "createdAt": "2026-04-08T17:31:53Z",
+      "additions": 28,
+      "deletions": 31,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "docs/published/handbook/engineering/databases/materialized-columns.md"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53760,
+      "title": "fix(actions): gate action reference count behind feature flag",
+      "url": "https://github.com/PostHog/posthog/pull/53760",
+      "author": {
+        "__typename": "User",
+        "login": "andyzzhao"
+      },
+      "mergedAt": "2026-04-08T20:34:59Z",
+      "createdAt": "2026-04-08T16:45:23Z",
+      "additions": 42,
+      "deletions": 18,
+      "changedFiles": 5,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/scenes-app-data-management-actions--actions-list--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-data-management-actions--actions-list--light.png"
+        },
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "products/actions/frontend/components/ActionsTable.tsx"
+        },
+        {
+          "path": "products/actions/frontend/logics/actionsLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T16:51:27Z",
+          "author": {
+            "__typename": "User",
+            "login": "MattPua"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53757,
+      "title": "chore(dashboards): lowercase template_name in template chooser analytics",
+      "url": "https://github.com/PostHog/posthog/pull/53757",
+      "author": {
+        "__typename": "User",
+        "login": "MattPua"
+      },
+      "mergedAt": "2026-04-08T16:50:29Z",
+      "createdAt": "2026-04-08T16:27:46Z",
+      "additions": 1,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/dashboard/dashboards/templates/dashboardTemplateChooserLogic.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53750,
+      "title": "fix(experiments): use correct indexes when building actors query.",
+      "url": "https://github.com/PostHog/posthog/pull/53750",
+      "author": {
+        "__typename": "User",
+        "login": "rodrigoi"
+      },
+      "mergedAt": "2026-04-08T18:09:49Z",
+      "createdAt": "2026-04-08T15:56:14Z",
+      "additions": 5,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/experiments/charts/funnel/StepBar.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53747,
+      "title": "chore(devex): add ready_patterns to services in mprocs-e2e.yml",
+      "url": "https://github.com/PostHog/posthog/pull/53747",
+      "author": {
+        "__typename": "User",
+        "login": "gantoine"
+      },
+      "mergedAt": "2026-04-08T22:33:03Z",
+      "createdAt": "2026-04-08T15:38:13Z",
+      "additions": 6,
+      "deletions": 2,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "bin/mprocs-e2e.yaml"
+        },
+        {
+          "path": "common/hogli/test_runner.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T15:45:34Z",
+          "author": {
+            "__typename": "User",
+            "login": "rnegron"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53746,
+      "title": "ci: narrow hobby CI path filter to runtime-relevant `bin/` scripts",
+      "url": "https://github.com/PostHog/posthog/pull/53746",
+      "author": {
+        "__typename": "User",
+        "login": "rnegron"
+      },
+      "mergedAt": "2026-04-08T19:32:28Z",
+      "createdAt": "2026-04-08T15:37:08Z",
+      "additions": 17,
+      "deletions": 2,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": ".github/workflows/ci-hobby.yml"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T19:31:06Z",
+          "author": {
+            "__typename": "User",
+            "login": "pauldambra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53745,
+      "title": "chore: remove ff support email",
+      "url": "https://github.com/PostHog/posthog/pull/53745",
+      "author": {
+        "__typename": "User",
+        "login": "veryayskiy"
+      },
+      "mergedAt": "2026-04-08T16:14:16Z",
+      "createdAt": "2026-04-08T15:36:55Z",
+      "additions": 0,
+      "deletions": 2,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/settings/SettingsMap.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53732,
+      "title": "chore(insights): move the combine events button under the popover menu",
+      "url": "https://github.com/PostHog/posthog/pull/53732",
+      "author": {
+        "__typename": "User",
+        "login": "gesh"
+      },
+      "mergedAt": "2026-04-08T19:13:17Z",
+      "createdAt": "2026-04-08T14:12:09Z",
+      "additions": 33,
+      "deletions": 21,
+      "changedFiles": 27,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/components-search--searching--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-search--searching--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--bordered--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--bordered--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--funnel-like--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--funnel-like--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--property-filters-with-popover--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--property-filters-with-popover--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--sortable--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--sortable--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--standard--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/filters-action-filter--standard--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-funnels--funnel-left-to-right-edit-viewports--medium--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-funnels--funnel-time-to-convert-edit--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-funnels--funnel-time-to-convert-edit--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-funnels--funnel-with-inline-events-edit--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-funnels--funnel-with-inline-events-edit--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-trendsline--trends-line-multi-edit--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-trendsline--trends-line-multi-edit--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-trendsline--trends-line-multi-edit-viewports--medium--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-trendsline--trends-line-multi-edit-viewports--medium--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-trendsline--trends-line-multi-edit-viewports--wide--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-trendsline--trends-line-multi-edit-viewports--wide--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/ActionFilterRow.test.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/ActionFilterRow.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/ActionFilterRowMenu.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T14:40:53Z",
+          "author": {
+            "__typename": "User",
+            "login": "sampennington"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53723,
+      "title": "fix(endpoints): accept hogql breakdown in insight variables",
+      "url": "https://github.com/PostHog/posthog/pull/53723",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-04-08T14:47:58Z",
+      "createdAt": "2026-04-08T13:08:12Z",
+      "additions": 117,
+      "deletions": 6,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/endpoints/backend/api.py"
+        },
+        {
+          "path": "products/endpoints/backend/tests/test_endpoint_execution.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T14:47:51Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewjmcgehee"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53717,
+      "title": "fix(experiments): clear MemberSelect search when dropdown closes",
+      "url": "https://github.com/PostHog/posthog/pull/53717",
+      "author": {
+        "__typename": "User",
+        "login": "jurajmajerik"
+      },
+      "mergedAt": "2026-04-08T19:01:55Z",
+      "createdAt": "2026-04-08T12:56:06Z",
+      "additions": 4,
+      "deletions": 2,
+      "changedFiles": 4,
+      "labels": [
+        "stamphog",
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/components-search--searching--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-search--searching--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/components/MemberSelect.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53715,
+      "title": "fix(trends): limit breakdown options for data warehouse series and add loading state",
+      "url": "https://github.com/PostHog/posthog/pull/53715",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T20:21:43Z",
+      "createdAt": "2026-04-08T12:50:30Z",
+      "additions": 34,
+      "deletions": 4,
+      "changedFiles": 7,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/InfiniteSelectResults.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilter.test.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilter.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/infiniteListLogic.ts"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/taxonomicFilterLogic.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/types.ts"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/BreakdownFilter/TaxonomicBreakdownPopover.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53713,
+      "title": "chore(endpoints): Endpoints should not be deleted if User is deleted",
+      "url": "https://github.com/PostHog/posthog/pull/53713",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-04-08T13:03:25Z",
+      "createdAt": "2026-04-08T12:39:09Z",
+      "additions": 27,
+      "deletions": 2,
+      "changedFiles": 3,
+      "labels": [
+        "priority-review"
+      ],
+      "files": [
+        {
+          "path": "products/endpoints/backend/migrations/0025_alter_endpoint_created_by.py"
+        },
+        {
+          "path": "products/endpoints/backend/migrations/max_migration.txt"
+        },
+        {
+          "path": "products/endpoints/backend/models.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T12:44:23Z",
+          "author": {
+            "__typename": "User",
+            "login": "andrewm4894"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53711,
+      "title": "fix(insights): stop month interval from including events before date_from",
+      "url": "https://github.com/PostHog/posthog/pull/53711",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-08T14:34:40Z",
+      "createdAt": "2026-04-08T12:37:53Z",
+      "additions": 33,
+      "deletions": 32,
+      "changedFiles": 4,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/hogql_queries/insights/trends/test/__snapshots__/test_boxplot_trends_query_runner.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/trends/test/test_trends.py"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/trends/test/test_trends_query_runner.py"
+        },
+        {
+          "path": "posthog/hogql_queries/utils/query_date_range.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53708,
+      "title": "chore: upgrade fuse.js from v6 to v7",
+      "url": "https://github.com/PostHog/posthog/pull/53708",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-08T19:03:34Z",
+      "createdAt": "2026-04-08T12:33:12Z",
+      "additions": 22,
+      "deletions": 12,
+      "changedFiles": 6,
+      "labels": [
+        "priority-review",
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/AddToDashboard/addToDashboardModalLogic.ts"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/types.ts"
+        },
+        {
+          "path": "frontend/src/scenes/data-warehouse/editor/sidebar/queryDatabaseLogic.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/settings/settingsLogic.ts"
+        },
+        {
+          "path": "pnpm-lock.yaml"
+        },
+        {
+          "path": "pnpm-workspace.yaml"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T15:06:31Z",
+          "author": {
+            "__typename": "User",
+            "login": "gantoine"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53706,
+      "title": "feat: add JSONDropKeys to a local setup",
+      "url": "https://github.com/PostHog/posthog/pull/53706",
+      "author": {
+        "__typename": "User",
+        "login": "orian"
+      },
+      "mergedAt": "2026-04-08T13:10:22Z",
+      "createdAt": "2026-04-08T12:25:11Z",
+      "additions": 11,
+      "deletions": 0,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "docker/clickhouse/user_defined_function.xml"
+        },
+        {
+          "path": "posthog/user_scripts/json_drop_keys_udf"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53705,
+      "title": "Refactor MCP service to use single exec tool with CLI interface",
+      "url": "https://github.com/PostHog/posthog/pull/53705",
+      "author": {
+        "__typename": "User",
+        "login": "skoob13"
+      },
+      "mergedAt": "2026-04-08T12:21:04Z",
+      "createdAt": "2026-04-08T12:19:49Z",
+      "additions": 65,
+      "deletions": 58,
+      "changedFiles": 4,
+      "labels": [],
+      "files": [
+        {
+          "path": "services/mcp/src/mcp.ts"
+        },
+        {
+          "path": "services/mcp/src/templates/cli-proxy-command.md"
+        },
+        {
+          "path": "services/mcp/src/templates/cli-proxy-tool.md"
+        },
+        {
+          "path": "services/mcp/src/tools/exec.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53704,
+      "title": "refactor(insights): rename and split property math selector components",
+      "url": "https://github.com/PostHog/posthog/pull/53704",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T20:39:11Z",
+      "createdAt": "2026-04-08T12:19:45Z",
+      "additions": 56,
+      "deletions": 42,
+      "changedFiles": 3,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/ActionFilterRow.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/BoxPlotPropertySelector.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/PropertyValueMathSelector.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53703,
+      "title": "fix(trends): limit property math options for data warehouse series",
+      "url": "https://github.com/PostHog/posthog/pull/53703",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T18:22:36Z",
+      "createdAt": "2026-04-08T12:19:43Z",
+      "additions": 56,
+      "deletions": 37,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/ActionFilterRow.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/PropertyMathSelector.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53695,
+      "title": "chore(claude-code): install deps in sandboxes",
+      "url": "https://github.com/PostHog/posthog/pull/53695",
+      "author": {
+        "__typename": "User",
+        "login": "skoob13"
+      },
+      "mergedAt": "2026-04-08T13:04:57Z",
+      "createdAt": "2026-04-08T11:26:29Z",
+      "additions": 173,
+      "deletions": 2,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": ".claude/hooks/install-tool-versions.sh"
+        },
+        {
+          "path": ".claude/hooks/setup-cloud.sh"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T13:00:24Z",
+          "author": {
+            "__typename": "User",
+            "login": "gantoine"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53693,
+      "title": "fix(cloud-agent): fix local docker sandbox provider",
+      "url": "https://github.com/PostHog/posthog/pull/53693",
+      "author": {
+        "__typename": "User",
+        "login": "tatoalo"
+      },
+      "mergedAt": "2026-04-08T12:06:00Z",
+      "createdAt": "2026-04-08T11:23:34Z",
+      "additions": 15,
+      "deletions": 7,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/tasks/backend/services/docker_sandbox.py"
+        },
+        {
+          "path": "products/tasks/backend/services/test_docker_sandbox.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T11:31:01Z",
+          "author": {
+            "__typename": "User",
+            "login": "sortafreel"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T11:24:19Z",
+          "author": {
+            "__typename": "User",
+            "login": "skoob13"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T11:24:14Z",
+          "author": {
+            "__typename": "User",
+            "login": "joshsny"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53691,
+      "title": "fix: Fix rust crypto install in personhog-router-leader",
+      "url": "https://github.com/PostHog/posthog/pull/53691",
+      "author": {
+        "__typename": "User",
+        "login": "jose-sequeira"
+      },
+      "mergedAt": "2026-04-08T11:12:06Z",
+      "createdAt": "2026-04-08T10:59:25Z",
+      "additions": 6,
+      "deletions": 0,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "rust/Cargo.lock"
+        },
+        {
+          "path": "rust/personhog-router/Cargo.toml"
+        },
+        {
+          "path": "rust/personhog-router/src/main.rs"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T10:59:57Z",
+          "author": {
+            "__typename": "User",
+            "login": "nickbest-ph"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53687,
+      "title": "test(subscriptions): Add new test for next delivery calculation",
+      "url": "https://github.com/PostHog/posthog/pull/53687",
+      "author": {
+        "__typename": "User",
+        "login": "vdekrijger"
+      },
+      "mergedAt": "2026-04-08T16:25:41Z",
+      "createdAt": "2026-04-08T10:47:38Z",
+      "additions": 57,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog",
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/Subscriptions/utils.test.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53686,
+      "title": "fix(recordings): prevent player getting stuck when ?t= param exceeds recording duration",
+      "url": "https://github.com/PostHog/posthog/pull/53686",
+      "author": {
+        "__typename": "User",
+        "login": "vdekrijger"
+      },
+      "mergedAt": "2026-04-08T14:00:12Z",
+      "createdAt": "2026-04-08T10:42:38Z",
+      "additions": 49,
+      "deletions": 1,
+      "changedFiles": 2,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/session-recordings/player/sessionRecordingPlayerLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/sessionRecordingPlayerLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T13:43:55Z",
+          "author": {
+            "__typename": "User",
+            "login": "TueHaulund"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53685,
+      "title": "feat(inbox): Explose signals report data in the detail pane",
+      "url": "https://github.com/PostHog/posthog/pull/53685",
+      "author": {
+        "__typename": "User",
+        "login": "sortafreel"
+      },
+      "mergedAt": "2026-04-08T17:09:11Z",
+      "createdAt": "2026-04-08T10:41:48Z",
+      "additions": 50,
+      "deletions": 2,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/signals/backend/serializers.py"
+        },
+        {
+          "path": "products/signals/backend/views.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T17:07:51Z",
+          "author": {
+            "__typename": "User",
+            "login": "Twixes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53680,
+      "title": "fix: Handle potential undefined fields in column options",
+      "url": "https://github.com/PostHog/posthog/pull/53680",
+      "author": {
+        "__typename": "User",
+        "login": "luke-belton"
+      },
+      "mergedAt": "2026-04-08T12:36:51Z",
+      "createdAt": "2026-04-08T10:22:27Z",
+      "additions": 1,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/DefinitionPopover/DefinitionPopoverContents.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T10:34:34Z",
+          "author": {
+            "__typename": "User",
+            "login": "pauldambra"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53678,
+      "title": "fix(mcp): set correct insight url",
+      "url": "https://github.com/PostHog/posthog/pull/53678",
+      "author": {
+        "__typename": "User",
+        "login": "gesh"
+      },
+      "mergedAt": "2026-04-08T11:22:55Z",
+      "createdAt": "2026-04-08T10:17:26Z",
+      "additions": 102,
+      "deletions": 18,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "services/mcp/src/tools/query-wrapper-factory.ts"
+        },
+        {
+          "path": "services/mcp/tests/tools/query-wrappers.integration.test.ts"
+        },
+        {
+          "path": "services/mcp/tests/unit/query-wrapper-factory.test.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T11:14:28Z",
+          "author": {
+            "__typename": "User",
+            "login": "skoob13"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53677,
+      "title": "refactor(llma): extract provider definitions into providers.rs",
+      "url": "https://github.com/PostHog/posthog/pull/53677",
+      "author": {
+        "__typename": "User",
+        "login": "carlos-marchal-ph"
+      },
+      "mergedAt": "2026-04-08T10:26:07Z",
+      "createdAt": "2026-04-08T10:07:04Z",
+      "additions": 249,
+      "deletions": 249,
+      "changedFiles": 4,
+      "labels": [
+        "team/llm-analytics"
+      ],
+      "files": [
+        {
+          "path": "rust/capture/src/otel/event_name.rs"
+        },
+        {
+          "path": "rust/capture/src/otel/fan_out.rs"
+        },
+        {
+          "path": "rust/capture/src/otel/mod.rs"
+        },
+        {
+          "path": "rust/capture/src/otel/providers.rs"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T10:12:55Z",
+          "author": {
+            "__typename": "User",
+            "login": "richardsolomou"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53671,
+      "title": "fix(replay): don't treat captureStopped as error when playback ended naturally",
+      "url": "https://github.com/PostHog/posthog/pull/53671",
+      "author": {
+        "__typename": "User",
+        "login": "TueHaulund"
+      },
+      "mergedAt": "2026-04-08T13:38:04Z",
+      "createdAt": "2026-04-08T09:15:40Z",
+      "additions": 14,
+      "deletions": 4,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "nodejs/src/session-replay/recording-rasterizer/capture/capture.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T13:09:52Z",
+          "author": {
+            "__typename": "User",
+            "login": "fasyy612"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53670,
+      "title": "fix: Revert \"fix(cohorts): fix static cohort duplication truncation and add admin re-sync\"",
+      "url": "https://github.com/PostHog/posthog/pull/53670",
+      "author": {
+        "__typename": "User",
+        "login": "luke-belton"
+      },
+      "mergedAt": "2026-04-08T09:39:19Z",
+      "createdAt": "2026-04-08T09:14:01Z",
+      "additions": 38,
+      "deletions": 63,
+      "changedFiles": 4,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/admin/admins/cohort_admin.py"
+        },
+        {
+          "path": "posthog/api/test/test_feature_flag.py"
+        },
+        {
+          "path": "posthog/models/cohort/cohort.py"
+        },
+        {
+          "path": "posthog/models/cohort/test/test_util.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T09:15:48Z",
+          "author": {
+            "__typename": "User",
+            "login": "benjackwhite"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53667,
+      "title": "fix: Fix rust crypto install in kafka-assigner",
+      "url": "https://github.com/PostHog/posthog/pull/53667",
+      "author": {
+        "__typename": "User",
+        "login": "jose-sequeira"
+      },
+      "mergedAt": "2026-04-08T09:19:56Z",
+      "createdAt": "2026-04-08T09:08:57Z",
+      "additions": 6,
+      "deletions": 0,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "rust/Cargo.lock"
+        },
+        {
+          "path": "rust/kafka-assigner/Cargo.toml"
+        },
+        {
+          "path": "rust/kafka-assigner/src/main.rs"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53665,
+      "title": "fix(mcp): make mcp_version filtering work for query wrapper tools",
+      "url": "https://github.com/PostHog/posthog/pull/53665",
+      "author": {
+        "__typename": "User",
+        "login": "skoob13"
+      },
+      "mergedAt": "2026-04-08T10:24:36Z",
+      "createdAt": "2026-04-08T09:05:24Z",
+      "additions": 35,
+      "deletions": 9,
+      "changedFiles": 14,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/data_warehouse/mcp/tools.yaml"
+        },
+        {
+          "path": "services/mcp/scripts/generate-tools.ts"
+        },
+        {
+          "path": "services/mcp/src/tools/generated/query-wrappers.ts"
+        },
+        {
+          "path": "services/mcp/src/tools/index.ts"
+        },
+        {
+          "path": "services/mcp/src/tools/query-wrapper-factory.ts"
+        },
+        {
+          "path": "services/mcp/src/tools/types.ts"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/v2/query-funnel.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/v2/query-lifecycle.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/v2/query-llm-trace.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/v2/query-llm-traces-list.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/v2/query-paths.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/v2/query-retention.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/v2/query-stickiness.json"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/v2/query-trends.json"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T09:11:21Z",
+          "author": {
+            "__typename": "User",
+            "login": "tatoalo"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53662,
+      "title": "chore: add quill npm publish GitHub Actions workflow",
+      "url": "https://github.com/PostHog/posthog/pull/53662",
+      "author": {
+        "__typename": "User",
+        "login": "adamleithp"
+      },
+      "mergedAt": "2026-04-08T18:43:57Z",
+      "createdAt": "2026-04-08T08:03:29Z",
+      "additions": 79,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": ".github/workflows/publish-quill-npm.yml"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T18:17:45Z",
+          "author": {
+            "__typename": "User",
+            "login": "Piccirello"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T15:09:24Z",
+          "author": {
+            "__typename": "User",
+            "login": "gantoine"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53661,
+      "title": "feat(subscriptions): increase retry budget for subscription delivery",
+      "url": "https://github.com/PostHog/posthog/pull/53661",
+      "author": {
+        "__typename": "User",
+        "login": "vdekrijger"
+      },
+      "mergedAt": "2026-04-08T12:48:35Z",
+      "createdAt": "2026-04-08T07:57:44Z",
+      "additions": 2,
+      "deletions": 3,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/models/resource_transfer/test/__snapshots__/test_visitor_field_snapshots.ambr"
+        },
+        {
+          "path": "posthog/temporal/subscriptions/workflows.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T12:48:06Z",
+          "author": {
+            "__typename": "User",
+            "login": "arthurdedeus"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53660,
+      "title": "fix(insights): fix bar chart click opening modal for wrong breakdown",
+      "url": "https://github.com/PostHog/posthog/pull/53660",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-08T09:01:34Z",
+      "createdAt": "2026-04-08T07:36:50Z",
+      "additions": 175,
+      "deletions": 9,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/insights/views/LineGraph/LineGraph.test.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/insights/views/LineGraph/LineGraph.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53658,
+      "title": "fix(funnels): avoid mutating correlation actor query properties",
+      "url": "https://github.com/PostHog/posthog/pull/53658",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T10:58:47Z",
+      "createdAt": "2026-04-08T07:12:25Z",
+      "additions": 26,
+      "deletions": 10,
+      "changedFiles": 2,
+      "labels": [
+        "codex",
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/hogql_queries/insights/funnels/funnel_correlation_query_runner.py"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/funnels/test/test_funnel_correlation_actors.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53657,
+      "title": "chore(insights): add stickiness storybook visual stories",
+      "url": "https://github.com/PostHog/posthog/pull/53657",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T17:33:33Z",
+      "createdAt": "2026-04-08T07:09:40Z",
+      "additions": 72,
+      "deletions": 0,
+      "changedFiles": 12,
+      "labels": [
+        "codex",
+        "stamphog",
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness-edit--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness-edit--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness-edit-viewports--medium--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness-edit-viewports--medium--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness-edit-viewports--superwide--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness-edit-viewports--superwide--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness-edit-viewports--wide--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-insights-stickiness--stickiness-edit-viewports--wide--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/scenes/insights/Stickiness.stories.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53656,
+      "title": "feat(llma): expose evaluation summary endpoint as an MCP tool",
+      "url": "https://github.com/PostHog/posthog/pull/53656",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-08T08:11:11Z",
+      "createdAt": "2026-04-08T07:06:56Z",
+      "additions": 572,
+      "deletions": 2,
+      "changedFiles": 8,
+      "labels": [
+        "team/llm-analytics",
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "products/llm_analytics/mcp/tools.yaml"
+        },
+        {
+          "path": "products/llm_analytics/skills/README.md"
+        },
+        {
+          "path": "products/llm_analytics/skills/exploring-llm-evaluations/SKILL.md"
+        },
+        {
+          "path": "services/mcp/schema/generated-tool-definitions.json"
+        },
+        {
+          "path": "services/mcp/schema/tool-definitions-all.json"
+        },
+        {
+          "path": "services/mcp/src/generated/llm_analytics/api.ts"
+        },
+        {
+          "path": "services/mcp/src/tools/generated/llm_analytics.ts"
+        },
+        {
+          "path": "services/mcp/tests/unit/__snapshots__/tool-schemas/common/llm-analytics-evaluation-summary-create.json"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53655,
+      "title": "fix(insights): restore prefixed stickiness axis labels",
+      "url": "https://github.com/PostHog/posthog/pull/53655",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T16:02:20Z",
+      "createdAt": "2026-04-08T06:47:55Z",
+      "additions": 21,
+      "deletions": 5,
+      "changedFiles": 6,
+      "labels": [
+        "codex",
+        "stamphog",
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/components-search--searching--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-search--searching--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/charts/utils/dates.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/charts/utils/dates.ts"
+        },
+        {
+          "path": "frontend/src/scenes/insights/views/LineGraph/LineGraph.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53653,
+      "title": "fix(insights): gate legacy filter-based insight writes",
+      "url": "https://github.com/PostHog/posthog/pull/53653",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T09:07:50Z",
+      "createdAt": "2026-04-08T06:21:14Z",
+      "additions": 63,
+      "deletions": 0,
+      "changedFiles": 2,
+      "labels": [
+        "codex",
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/api/insight.py"
+        },
+        {
+          "path": "posthog/api/test/test_insight.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53651,
+      "title": "fix(experiments): treat exposure criteria as dict in experiment actors query.",
+      "url": "https://github.com/PostHog/posthog/pull/53651",
+      "author": {
+        "__typename": "User",
+        "login": "rodrigoi"
+      },
+      "mergedAt": "2026-04-08T05:32:59Z",
+      "createdAt": "2026-04-08T04:48:41Z",
+      "additions": 1,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/hogql_queries/experiments/experiment_query_runner.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53644,
+      "title": "feat(sig): allow filtering by assignee",
+      "url": "https://github.com/PostHog/posthog/pull/53644",
+      "author": {
+        "__typename": "User",
+        "login": "oliverb123"
+      },
+      "mergedAt": "2026-04-08T19:07:00Z",
+      "createdAt": "2026-04-08T01:50:42Z",
+      "additions": 176,
+      "deletions": 35,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/signals/backend/models.py"
+        },
+        {
+          "path": "products/signals/backend/report_generation/resolve_reviewers.py"
+        },
+        {
+          "path": "products/signals/backend/views.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T17:23:42Z",
+          "author": {
+            "__typename": "User",
+            "login": "sortafreel"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T10:42:09Z",
+          "author": {
+            "__typename": "User",
+            "login": "Twixes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53640,
+      "title": "feat(surveys): redesign hosted survey page",
+      "url": "https://github.com/PostHog/posthog/pull/53640",
+      "author": {
+        "__typename": "User",
+        "login": "lucasheriques"
+      },
+      "mergedAt": "2026-04-08T14:22:56Z",
+      "createdAt": "2026-04-08T00:05:05Z",
+      "additions": 723,
+      "deletions": 685,
+      "changedFiles": 2,
+      "labels": [
+        "graphite-merge-queue"
+      ],
+      "files": [
+        {
+          "path": "posthog/settings/web.py"
+        },
+        {
+          "path": "posthog/templates/surveys/public_survey.html"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T14:22:38Z",
+          "author": {
+            "__typename": "User",
+            "login": "lricoy"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53639,
+      "title": "fix(error-tracking): support token scopes on issue actions",
+      "url": "https://github.com/PostHog/posthog/pull/53639",
+      "author": {
+        "__typename": "User",
+        "login": "cat-ph"
+      },
+      "mergedAt": "2026-04-08T11:24:29Z",
+      "createdAt": "2026-04-07T23:22:11Z",
+      "additions": 66,
+      "deletions": 0,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/api/test/test_personal_api_keys.py"
+        },
+        {
+          "path": "posthog/test/test_permissions.py"
+        },
+        {
+          "path": "products/error_tracking/backend/api/issues.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T11:12:25Z",
+          "author": {
+            "__typename": "User",
+            "login": "ablaszkiewicz"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T08:50:36Z",
+          "author": {
+            "__typename": "User",
+            "login": "hpouillot"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53637,
+      "title": "chore: populate DuckLakeBackfill from existing DuckLakeCatalog entries",
+      "url": "https://github.com/PostHog/posthog/pull/53637",
+      "author": {
+        "__typename": "User",
+        "login": "EDsCODE"
+      },
+      "mergedAt": "2026-04-08T15:57:33Z",
+      "createdAt": "2026-04-07T23:04:47Z",
+      "additions": 22,
+      "deletions": 1,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/migrations/1089_ducklake_backfill_populate.py"
+        },
+        {
+          "path": "posthog/migrations/max_migration.txt"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T23:21:54Z",
+          "author": {
+            "__typename": "User",
+            "login": "jghoman"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53636,
+      "title": "feat: add DuckLakeBackfill model for per-team backfill enablement",
+      "url": "https://github.com/PostHog/posthog/pull/53636",
+      "author": {
+        "__typename": "User",
+        "login": "EDsCODE"
+      },
+      "mergedAt": "2026-04-08T00:19:38Z",
+      "createdAt": "2026-04-07T23:01:44Z",
+      "additions": 86,
+      "deletions": 2,
+      "changedFiles": 5,
+      "labels": [],
+      "files": [
+        {
+          "path": ".github/scripts/check-idor-model-coverage.py"
+        },
+        {
+          "path": "posthog/ducklake/models.py"
+        },
+        {
+          "path": "posthog/migrations/1088_ducklake_backfill_model.py"
+        },
+        {
+          "path": "posthog/migrations/max_migration.txt"
+        },
+        {
+          "path": "posthog/models/__init__.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T23:21:19Z",
+          "author": {
+            "__typename": "User",
+            "login": "jghoman"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53634,
+      "title": "chore(phai): remove phai disclaimer",
+      "url": "https://github.com/PostHog/posthog/pull/53634",
+      "author": {
+        "__typename": "User",
+        "login": "cvolzer3"
+      },
+      "mergedAt": "2026-04-08T20:29:20Z",
+      "createdAt": "2026-04-07T22:08:24Z",
+      "additions": 4,
+      "deletions": 13,
+      "changedFiles": 3,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/max/components/QuestionInput.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/max/components/SidebarQuestionInput.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/project-homepage/ai-first/HomepageInput.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T14:41:04Z",
+          "author": {
+            "__typename": "User",
+            "login": "Twixes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53627,
+      "title": "fix(phai): margin nit for queued messages",
+      "url": "https://github.com/PostHog/posthog/pull/53627",
+      "author": {
+        "__typename": "User",
+        "login": "cvolzer3"
+      },
+      "mergedAt": "2026-04-08T20:28:55Z",
+      "createdAt": "2026-04-07T21:11:00Z",
+      "additions": 1,
+      "deletions": 1,
+      "changedFiles": 1,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/max/components/QuestionInput.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T06:07:56Z",
+          "author": {
+            "__typename": "User",
+            "login": "VojtechBartos"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53626,
+      "title": "refactor(funnels): replace legacy filters in trends actors test",
+      "url": "https://github.com/PostHog/posthog/pull/53626",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T06:47:59Z",
+      "createdAt": "2026-04-07T21:06:00Z",
+      "additions": 24,
+      "deletions": 21,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/hogql_queries/insights/funnels/test/test_funnel_trends_actors.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53625,
+      "title": "refactor(trends): replace legacy property filter cleaning in dwh tests",
+      "url": "https://github.com/PostHog/posthog/pull/53625",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T06:07:29Z",
+      "createdAt": "2026-04-07T20:59:59Z",
+      "additions": 11,
+      "deletions": 16,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/hogql_queries/insights/trends/test/test_trends_data_warehouse_query.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53624,
+      "title": "refactor(trends): replace filters with queries in dashboard tests",
+      "url": "https://github.com/PostHog/posthog/pull/53624",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T09:07:18Z",
+      "createdAt": "2026-04-07T20:55:55Z",
+      "additions": 24,
+      "deletions": 25,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/api/test/dashboards/test_dashboard.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53620,
+      "title": "chore(insights): split out formatting for lifecycle, retention and trends",
+      "url": "https://github.com/PostHog/posthog/pull/53620",
+      "author": {
+        "__typename": "User",
+        "login": "sakce"
+      },
+      "mergedAt": "2026-04-08T12:05:06Z",
+      "createdAt": "2026-04-07T20:44:11Z",
+      "additions": 115,
+      "deletions": 94,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/hogql_queries/insights/lifecycle_query_runner.py"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/retention_query_runner.py"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/trends/trends_query_runner.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T12:05:02Z",
+          "author": {
+            "__typename": "User",
+            "login": "sampennington"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53617,
+      "title": "chore: add debug logging for backfill person properties performance",
+      "url": "https://github.com/PostHog/posthog/pull/53617",
+      "author": {
+        "__typename": "User",
+        "login": "gustavohstrassburger"
+      },
+      "mergedAt": "2026-04-08T02:39:16Z",
+      "createdAt": "2026-04-07T20:28:07Z",
+      "additions": 19,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/temporal/messaging/backfill_precalculated_person_properties_workflow.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T20:32:38Z",
+          "author": {
+            "__typename": "User",
+            "login": "dmarticus"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53613,
+      "title": "feat(toolbar): support TOOLBAR_PUBLIC_PATH override for versioned CDN bundles",
+      "url": "https://github.com/PostHog/posthog/pull/53613",
+      "author": {
+        "__typename": "User",
+        "login": "dustinbyrne"
+      },
+      "mergedAt": "2026-04-08T19:48:08Z",
+      "createdAt": "2026-04-07T20:05:22Z",
+      "additions": 52,
+      "deletions": 10,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/globals.d.ts"
+        },
+        {
+          "path": "frontend/src/toolbar/ToolbarApp.tsx"
+        },
+        {
+          "path": "frontend/toolbar-config.mjs"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T12:02:19Z",
+          "author": {
+            "__typename": "User",
+            "login": "marandaneto"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53612,
+      "title": "refactor(web-analytics): move bot definitions out of hogql",
+      "url": "https://github.com/PostHog/posthog/pull/53612",
+      "author": {
+        "__typename": "User",
+        "login": "lricoy"
+      },
+      "mergedAt": "2026-04-08T04:03:48Z",
+      "createdAt": "2026-04-07T19:59:47Z",
+      "additions": 217,
+      "deletions": 118,
+      "changedFiles": 9,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/hogql/functions/test/__snapshots__/test_traffic_type_snapshot.ambr"
+        },
+        {
+          "path": "posthog/hogql/functions/test/test_traffic_type_functions.py"
+        },
+        {
+          "path": "posthog/hogql/functions/test/test_traffic_type_real_ua.py"
+        },
+        {
+          "path": "posthog/hogql/functions/traffic_type.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/bot_definitions.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/bot_ua_fixtures.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/test_bot_definitions.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/traffic_type.py"
+        },
+        {
+          "path": "posthog/management/commands/generate_bot_demo_data.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T22:49:00Z",
+          "author": {
+            "__typename": "User",
+            "login": "georgemunyoro"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53611,
+      "title": "feat(web-analytics): split llm_crawler into ai_crawler/ai_search/ai_assistant",
+      "url": "https://github.com/PostHog/posthog/pull/53611",
+      "author": {
+        "__typename": "User",
+        "login": "lricoy"
+      },
+      "mergedAt": "2026-04-08T02:11:59Z",
+      "createdAt": "2026-04-07T19:48:17Z",
+      "additions": 132,
+      "deletions": 112,
+      "changedFiles": 7,
+      "labels": [],
+      "files": [
+        {
+          "path": "nodejs/src/cdp/hog-transformations/bots/bots.ts"
+        },
+        {
+          "path": "posthog/hogql/functions/bot_ua_fixtures.py"
+        },
+        {
+          "path": "posthog/hogql/functions/test/__snapshots__/test_traffic_type_snapshot.ambr"
+        },
+        {
+          "path": "posthog/hogql/functions/test/test_traffic_type_functions.py"
+        },
+        {
+          "path": "posthog/hogql/functions/traffic_type.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/traffic_type.py"
+        },
+        {
+          "path": "posthog/management/commands/generate_bot_demo_data.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 8
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T22:53:27Z",
+          "author": {
+            "__typename": "User",
+            "login": "georgemunyoro"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53610,
+      "title": "feat(devex): build phrocs from source during flox activation",
+      "url": "https://github.com/PostHog/posthog/pull/53610",
+      "author": {
+        "__typename": "User",
+        "login": "gantoine"
+      },
+      "mergedAt": "2026-04-08T15:32:43Z",
+      "createdAt": "2026-04-07T19:28:28Z",
+      "additions": 6,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": ".flox/env/on-activate.sh"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T15:31:46Z",
+          "author": {
+            "__typename": "User",
+            "login": "rnegron"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53609,
+      "title": "feat(replay): clean up url trigger matching v2 ui",
+      "url": "https://github.com/PostHog/posthog/pull/53609",
+      "author": {
+        "__typename": "User",
+        "login": "ksvat"
+      },
+      "mergedAt": "2026-04-08T20:39:52Z",
+      "createdAt": "2026-04-07T19:12:06Z",
+      "additions": 48,
+      "deletions": 56,
+      "changedFiles": 8,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/scenes-app-settings-authentication-domains--enterprise-mixed--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-settings-authentication-domains--one-unverified-domain--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-settings-organization--settings-organization-members--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-settings-organization--settings-organization-members--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-other-org-member-invites--current-user-is-admin--light.png"
+        },
+        {
+          "path": "frontend/src/lib/components/IngestionControls/triggers/triggerGroups/CreateFromLegacyModal.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/IngestionControls/triggers/triggerGroups/TriggerGroupCard.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/IngestionControls/triggers/triggerGroups/TriggerGroupsEditor.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T08:10:51Z",
+          "author": {
+            "__typename": "User",
+            "login": "fasyy612"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53605,
+      "title": "chore(devex): upgrade TypeScript from 5.7 to 5.8",
+      "url": "https://github.com/PostHog/posthog/pull/53605",
+      "author": {
+        "__typename": "User",
+        "login": "gantoine"
+      },
+      "mergedAt": "2026-04-08T22:32:48Z",
+      "createdAt": "2026-04-07T18:34:08Z",
+      "additions": 490,
+      "deletions": 489,
+      "changedFiles": 110,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "common/hogvm/typescript/src/__tests__/execute.test.ts"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--alerts-only--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--alerts-only--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--alerts-with-changelog--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--alerts-with-changelog--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--changelog-only--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--changelog-only--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--chat-with-ui-context--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--chat-with-ui-context--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--dangerous-operation-pending-approval--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--dangerous-operation-pending-approval--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--dangerous-operation-pending-approval-long-content--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--dangerous-operation-pending-approval-long-content--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--empty-thread-loading--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--empty-thread-loading--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--generation-failure-thread--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--generation-failure-thread--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--multi-visualization-in-thread--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--multi-visualization-in-thread--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--multiple-alerts--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--multiple-alerts--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--notebook-artifact-markdown-only--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--notebook-artifact-markdown-only--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--notebook-artifact-mixed-content--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--notebook-artifact-mixed-content--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--notebook-artifact-with-loading-and-errors--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--notebook-artifact-with-loading-and-errors--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--notebook-artifact-with-visualizations--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--notebook-artifact-with-visualizations--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--outage-alert--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--outage-alert--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--outage-with-changelog--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--outage-with-changelog--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--planning-component--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--planning-component--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--reasoning-component--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--reasoning-component--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--search-error-tracking-issues-empty--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--search-error-tracking-issues-empty--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--search-error-tracking-issues-with-results--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--search-error-tracking-issues-with-results--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--search-session-recordings-empty--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--search-session-recordings-empty--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--search-session-recordings-with-results--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--search-session-recordings-with-results--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--shared-thread--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--shared-thread--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--task-execution-component--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--task-execution-component--light.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-posthog-ai--task-execution-with-failure--dark.png"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 11
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T18:44:23Z",
+          "author": {
+            "__typename": "User",
+            "login": "rnegron"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53599,
+      "title": "chore(error-tracking): add sticky routing",
+      "url": "https://github.com/PostHog/posthog/pull/53599",
+      "author": {
+        "__typename": "User",
+        "login": "z0br0wn"
+      },
+      "mergedAt": "2026-04-08T18:37:12Z",
+      "createdAt": "2026-04-07T17:56:12Z",
+      "additions": 358,
+      "deletions": 100,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "nodejs/src/ingestion/error-tracking/cymbal/client.test.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/error-tracking/cymbal/client.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T08:05:04Z",
+          "author": {
+            "__typename": "User",
+            "login": "hpouillot"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T20:22:36Z",
+          "author": {
+            "__typename": "User",
+            "login": "eli-r-ph"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53598,
+      "title": "feat(llma): tag stamphog traces with ai_product property",
+      "url": "https://github.com/PostHog/posthog/pull/53598",
+      "author": {
+        "__typename": "User",
+        "login": "andrewm4894"
+      },
+      "mergedAt": "2026-04-08T03:05:28Z",
+      "createdAt": "2026-04-07T17:36:31Z",
+      "additions": 1,
+      "deletions": 0,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "tools/pr-approval-agent/reviewer.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T03:05:25Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T18:03:35Z",
+          "author": {
+            "__typename": "User",
+            "login": "rnegron"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53597,
+      "title": "test: Add additional test flagged by graphite",
+      "url": "https://github.com/PostHog/posthog/pull/53597",
+      "author": {
+        "__typename": "User",
+        "login": "vdekrijger"
+      },
+      "mergedAt": "2026-04-08T07:40:14Z",
+      "createdAt": "2026-04-07T17:28:57Z",
+      "additions": 28,
+      "deletions": 3,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/temporal/tests/test_slo_interceptor.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53596,
+      "title": "feat(stripe-mock): Add subscription_metadata and charge_metadata config",
+      "url": "https://github.com/PostHog/posthog/pull/53596",
+      "author": {
+        "__typename": "User",
+        "login": "arthurdedeus"
+      },
+      "mergedAt": "2026-04-08T13:10:00Z",
+      "createdAt": "2026-04-07T17:24:14Z",
+      "additions": 12,
+      "deletions": 4,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "services/stripe-mock/src/stripe_mock/config.py"
+        },
+        {
+          "path": "services/stripe-mock/src/stripe_mock/data/scenarios.py"
+        },
+        {
+          "path": "services/stripe-mock/stripe-mock.config.yaml"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T12:56:59Z",
+          "author": {
+            "__typename": "User",
+            "login": "vdekrijger"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53595,
+      "title": "feat(revenue-analytics): Resolve posthog_person_distinct_id from child Stripe objects",
+      "url": "https://github.com/PostHog/posthog/pull/53595",
+      "author": {
+        "__typename": "User",
+        "login": "arthurdedeus"
+      },
+      "mergedAt": "2026-04-08T22:29:44Z",
+      "createdAt": "2026-04-07T17:24:13Z",
+      "additions": 3211,
+      "deletions": 4521,
+      "changedFiles": 15,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/hogql/database/schema/test/__snapshots__/test_groups_revenue_analytics.ambr"
+        },
+        {
+          "path": "posthog/hogql/database/schema/test/__snapshots__/test_persons_revenue_analytics.ambr"
+        },
+        {
+          "path": "posthog/hogql/database/schema/test/base.py"
+        },
+        {
+          "path": "products/data_warehouse/backend/data_load/test/test_source_templates.py"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_gross_revenue_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_metrics_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_mrr_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_overview_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/__snapshots__/test_revenue_analytics_top_customers_query_runner.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/views/sources/constants.py"
+        },
+        {
+          "path": "products/revenue_analytics/backend/views/sources/stripe/customer.py"
+        },
+        {
+          "path": "products/revenue_analytics/backend/views/sources/test/stripe/__snapshots__/test_stripe_customer.ambr"
+        },
+        {
+          "path": "products/revenue_analytics/backend/views/sources/test/stripe/test_stripe_customer.py"
+        },
+        {
+          "path": "products/revenue_analytics/backend/views/sources/test/stripe/test_stripe_customer_metadata_resolution.py"
+        },
+        {
+          "path": "products/revenue_analytics/backend/views/sources/test/stripe/test_stripe_customer_persons_join.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 8
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T20:24:51Z",
+          "author": {
+            "__typename": "User",
+            "login": "georgemunyoro"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T15:34:20Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53594,
+      "title": "fix(revenue-analytics): Use correct field name in persons join",
+      "url": "https://github.com/PostHog/posthog/pull/53594",
+      "author": {
+        "__typename": "User",
+        "login": "arthurdedeus"
+      },
+      "mergedAt": "2026-04-08T20:31:34Z",
+      "createdAt": "2026-04-07T17:24:10Z",
+      "additions": 187,
+      "deletions": 20,
+      "changedFiles": 8,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/hogql/database/schema/test/base.py"
+        },
+        {
+          "path": "products/data_warehouse/backend/data_load/source_templates.py"
+        },
+        {
+          "path": "products/data_warehouse/backend/data_load/test/test_source_templates.py"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/data/README.md"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/data/stripe_charges.csv"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/data/stripe_customers.csv"
+        },
+        {
+          "path": "products/revenue_analytics/backend/hogql_queries/test/data/stripe_subscriptions.csv"
+        },
+        {
+          "path": "products/revenue_analytics/backend/views/sources/test/stripe/test_stripe_customer_persons_join.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T20:24:15Z",
+          "author": {
+            "__typename": "User",
+            "login": "georgemunyoro"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T15:34:09Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53577,
+      "title": "fix(error-tracking): remove settings split for autocapture",
+      "url": "https://github.com/PostHog/posthog/pull/53577",
+      "author": {
+        "__typename": "User",
+        "login": "hpouillot"
+      },
+      "mergedAt": "2026-04-08T11:28:54Z",
+      "createdAt": "2026-04-07T14:47:43Z",
+      "additions": 29,
+      "deletions": 54,
+      "changedFiles": 4,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/constants.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/settings/SettingsMap.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/ErrorTrackingScene.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/scenes/ErrorTrackingScene/errorTrackingSceneLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T11:15:40Z",
+          "author": {
+            "__typename": "User",
+            "login": "ablaszkiewicz"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T14:52:01Z",
+          "author": {
+            "__typename": "User",
+            "login": "ReeceJones"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53565,
+      "title": "feat(workflows-batch-export): Run up to 1k concurrent requests",
+      "url": "https://github.com/PostHog/posthog/pull/53565",
+      "author": {
+        "__typename": "User",
+        "login": "tomasfarias"
+      },
+      "mergedAt": "2026-04-08T13:18:13Z",
+      "createdAt": "2026-04-07T13:24:13Z",
+      "additions": 163,
+      "deletions": 68,
+      "changedFiles": 5,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/settings/batch_exports.py"
+        },
+        {
+          "path": "products/batch_exports/backend/temporal/destinations/workflows_batch_export.py"
+        },
+        {
+          "path": "products/batch_exports/backend/temporal/utils.py"
+        },
+        {
+          "path": "products/batch_exports/backend/tests/temporal/destinations/workflows/test_activity.py"
+        },
+        {
+          "path": "products/batch_exports/backend/tests/temporal/test_batch_export_utils.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 10
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T09:59:04Z",
+          "author": {
+            "__typename": "User",
+            "login": "rossgray"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53563,
+      "title": "feat(onboarding): iOS error tracking GA",
+      "url": "https://github.com/PostHog/posthog/pull/53563",
+      "author": {
+        "__typename": "User",
+        "login": "ioannisj"
+      },
+      "mergedAt": "2026-04-08T06:57:35Z",
+      "createdAt": "2026-04-07T13:07:25Z",
+      "additions": 5,
+      "deletions": 13,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "docs/onboarding/error-tracking/ios.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T06:32:13Z",
+          "author": {
+            "__typename": "User",
+            "login": "marandaneto"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53560,
+      "title": "chore(experiments): Add e2e specs for experiment lifecycle",
+      "url": "https://github.com/PostHog/posthog/pull/53560",
+      "author": {
+        "__typename": "User",
+        "login": "mp-hog"
+      },
+      "mergedAt": "2026-04-08T11:26:43Z",
+      "createdAt": "2026-04-07T12:42:28Z",
+      "additions": 301,
+      "deletions": 0,
+      "changedFiles": 3,
+      "labels": [
+        "skip-inkeep-docs"
+      ],
+      "files": [
+        {
+          "path": "playwright/e2e/experiments/experiment-lifecycle.spec.ts"
+        },
+        {
+          "path": "playwright/utils/playwright-setup.ts"
+        },
+        {
+          "path": "posthog/test/playwright_setup_functions.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T10:41:55Z",
+          "author": {
+            "__typename": "User",
+            "login": "andehen"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53554,
+      "title": "feat: Add ingestion api",
+      "url": "https://github.com/PostHog/posthog/pull/53554",
+      "author": {
+        "__typename": "User",
+        "login": "jose-sequeira"
+      },
+      "mergedAt": "2026-04-08T09:03:21Z",
+      "createdAt": "2026-04-07T12:15:42Z",
+      "additions": 583,
+      "deletions": 0,
+      "changedFiles": 7,
+      "labels": [],
+      "files": [
+        {
+          "path": "nodejs/src/capabilities.ts"
+        },
+        {
+          "path": "nodejs/src/common/config.ts"
+        },
+        {
+          "path": "nodejs/src/index.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/api/kafka-message-converter.test.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/api/kafka-message-converter.ts"
+        },
+        {
+          "path": "nodejs/src/ingestion/api/types.ts"
+        },
+        {
+          "path": "nodejs/src/servers/ingestion-api-server.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T22:50:57Z",
+          "author": {
+            "__typename": "User",
+            "login": "pl"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53553,
+      "title": "fix(error tracking): update filter search placeholder",
+      "url": "https://github.com/PostHog/posthog/pull/53553",
+      "author": {
+        "__typename": "User",
+        "login": "hpouillot"
+      },
+      "mergedAt": "2026-04-08T09:42:56Z",
+      "createdAt": "2026-04-07T12:14:49Z",
+      "additions": 7,
+      "deletions": 3,
+      "changedFiles": 2,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilter.tsx"
+        },
+        {
+          "path": "products/error_tracking/frontend/components/IssueFilters/FilterGroup.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T12:38:29Z",
+          "author": {
+            "__typename": "User",
+            "login": "cat-ph"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53550,
+      "title": "fix(recordings): fall back to nearest segment when export timestamp exceeds recording duration",
+      "url": "https://github.com/PostHog/posthog/pull/53550",
+      "author": {
+        "__typename": "User",
+        "login": "vdekrijger"
+      },
+      "mergedAt": "2026-04-08T08:10:43Z",
+      "createdAt": "2026-04-07T11:56:56Z",
+      "additions": 23,
+      "deletions": 16,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/scenes/session-recordings/player/sessionRecordingPlayerLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/sessionRecordingPlayerLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T08:05:02Z",
+          "author": {
+            "__typename": "User",
+            "login": "TueHaulund"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53539,
+      "title": "feat(scopes): expose comment and approvals viewsets via Personal API Keys",
+      "url": "https://github.com/PostHog/posthog/pull/53539",
+      "author": {
+        "__typename": "User",
+        "login": "yasen-posthog"
+      },
+      "mergedAt": "2026-04-08T06:05:09Z",
+      "createdAt": "2026-04-07T10:23:06Z",
+      "additions": 208,
+      "deletions": 7,
+      "changedFiles": 9,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/lib/scopes.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/settings/user/personalAPIKeysLogic.tsx"
+        },
+        {
+          "path": "frontend/src/types.ts"
+        },
+        {
+          "path": "posthog/api/advanced_activity_logs/viewset.py"
+        },
+        {
+          "path": "posthog/api/comments.py"
+        },
+        {
+          "path": "posthog/api/test/test_personal_api_keys.py"
+        },
+        {
+          "path": "posthog/approvals/api.py"
+        },
+        {
+          "path": "posthog/approvals/tests/test_approvals_api.py"
+        },
+        {
+          "path": "posthog/scopes.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T21:21:36Z",
+          "author": {
+            "__typename": "User",
+            "login": "ReeceJones"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53521,
+      "title": "refactor(funnels): replace filters with queries in funnel correlation actors tests",
+      "url": "https://github.com/PostHog/posthog/pull/53521",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T09:50:48Z",
+      "createdAt": "2026-04-07T06:06:31Z",
+      "additions": 285,
+      "deletions": 327,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/hogql_queries/insights/funnels/test/test_funnel_correlation.py"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/funnels/test/test_funnel_correlation_actors.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 8
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T09:11:46Z",
+          "author": {
+            "__typename": "User",
+            "login": "sampennington"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53491,
+      "title": "fix(session-analytics): stop %20 from being appended to session attribution explorer URLs",
+      "url": "https://github.com/PostHog/posthog/pull/53491",
+      "author": {
+        "__typename": "User",
+        "login": "slshults"
+      },
+      "mergedAt": "2026-04-08T17:52:18Z",
+      "createdAt": "2026-04-06T19:55:50Z",
+      "additions": 8,
+      "deletions": 5,
+      "changedFiles": 1,
+      "labels": [
+        "feature/session-analytics",
+        "team/web-analytics",
+        "skip-inkeep-docs"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/web-analytics/SessionAttributionExplorer/sessionAttributionExplorerLogic.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T17:51:16Z",
+          "author": {
+            "__typename": "User",
+            "login": "lricoy"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53484,
+      "title": "fix: centralise signals-related hogql queries",
+      "url": "https://github.com/PostHog/posthog/pull/53484",
+      "author": {
+        "__typename": "User",
+        "login": "oliverb123"
+      },
+      "mergedAt": "2026-04-08T10:30:38Z",
+      "createdAt": "2026-04-06T19:13:04Z",
+      "additions": 590,
+      "deletions": 552,
+      "changedFiles": 8,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/signals/backend/temporal/__init__.py"
+        },
+        {
+          "path": "products/signals/backend/temporal/deletion.py"
+        },
+        {
+          "path": "products/signals/backend/temporal/grouping.py"
+        },
+        {
+          "path": "products/signals/backend/temporal/reingestion.py"
+        },
+        {
+          "path": "products/signals/backend/temporal/signal_queries.py"
+        },
+        {
+          "path": "products/signals/backend/temporal/summary.py"
+        },
+        {
+          "path": "products/signals/backend/utils.py"
+        },
+        {
+          "path": "products/signals/backend/views.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T10:29:46Z",
+          "author": {
+            "__typename": "User",
+            "login": "Twixes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53479,
+      "title": "feat(actions): show reference count in actions list",
+      "url": "https://github.com/PostHog/posthog/pull/53479",
+      "author": {
+        "__typename": "User",
+        "login": "andyzzhao"
+      },
+      "mergedAt": "2026-04-08T15:01:22Z",
+      "createdAt": "2026-04-06T18:37:50Z",
+      "additions": 383,
+      "deletions": 31,
+      "changedFiles": 8,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/__snapshots__/scenes-app-data-management-actions--actions-list--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/scenes-app-data-management-actions--actions-list--light.png"
+        },
+        {
+          "path": "frontend/src/types.ts"
+        },
+        {
+          "path": "posthog/api/action.py"
+        },
+        {
+          "path": "posthog/api/test/test_action.py"
+        },
+        {
+          "path": "products/actions/frontend/components/ActionsTable.tsx"
+        },
+        {
+          "path": "products/actions/frontend/logics/actionsLogic.ts"
+        },
+        {
+          "path": "products/actions/frontend/pages/Action.stories.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T13:29:19Z",
+          "author": {
+            "__typename": "User",
+            "login": "MattPua"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53443,
+      "title": "chore(mcp): track initialization metrics and duration",
+      "url": "https://github.com/PostHog/posthog/pull/53443",
+      "author": {
+        "__typename": "User",
+        "login": "skoob13"
+      },
+      "mergedAt": "2026-04-08T09:24:21Z",
+      "createdAt": "2026-04-06T14:32:43Z",
+      "additions": 18,
+      "deletions": 0,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "services/mcp/src/index.ts"
+        },
+        {
+          "path": "services/mcp/src/lib/analytics.ts"
+        },
+        {
+          "path": "services/mcp/src/mcp.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T08:34:03Z",
+          "author": {
+            "__typename": "User",
+            "login": "joshsny"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T08:32:57Z",
+          "author": {
+            "__typename": "User",
+            "login": "VojtechBartos"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53349,
+      "title": "feat: add pay_as_you_go plan to service catalog and update_service endpoint",
+      "url": "https://github.com/PostHog/posthog/pull/53349",
+      "author": {
+        "__typename": "User",
+        "login": "MattBro"
+      },
+      "mergedAt": "2026-04-08T16:43:56Z",
+      "createdAt": "2026-04-03T21:30:29Z",
+      "additions": 242,
+      "deletions": 16,
+      "changedFiles": 5,
+      "labels": [],
+      "files": [
+        {
+          "path": "ee/api/agentic_provisioning/test/test_services.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/test/test_update_service.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/views.py"
+        },
+        {
+          "path": "ee/urls.py"
+        },
+        {
+          "path": "services/stripe-app/stripe-app.json"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T15:36:29Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53347,
+      "title": "fix(remote-config): drop POSTHOG_JS_SCRIPTS_BASE_URL and scriptBaseUrl",
+      "url": "https://github.com/PostHog/posthog/pull/53347",
+      "author": {
+        "__typename": "User",
+        "login": "dustinbyrne"
+      },
+      "mergedAt": "2026-04-08T19:16:47Z",
+      "createdAt": "2026-04-03T20:53:20Z",
+      "additions": 0,
+      "deletions": 35,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/models/remote_config.py"
+        },
+        {
+          "path": "posthog/models/test/test_remote_config.py"
+        },
+        {
+          "path": "posthog/settings/web.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T11:59:28Z",
+          "author": {
+            "__typename": "User",
+            "login": "marandaneto"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53333,
+      "title": "fix(cdp): Fix contradictory advice on cohort usage in test account filters",
+      "url": "https://github.com/PostHog/posthog/pull/53333",
+      "author": {
+        "__typename": "User",
+        "login": "dmarchuk"
+      },
+      "mergedAt": "2026-04-08T08:38:34Z",
+      "createdAt": "2026-04-03T16:57:18Z",
+      "additions": 9,
+      "deletions": 36,
+      "changedFiles": 3,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/hog-functions/HogFunctionScene.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/hog-functions/configuration/hogFunctionConfigurationLogic.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/settings/environment/TestAccountFiltersConfig.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53315,
+      "title": "feat(replay): click to replay timestamp for nested inspector rows",
+      "url": "https://github.com/PostHog/posthog/pull/53315",
+      "author": {
+        "__typename": "User",
+        "login": "fasyy612"
+      },
+      "mergedAt": "2026-04-08T08:53:42Z",
+      "createdAt": "2026-04-03T13:02:46Z",
+      "additions": 33,
+      "deletions": 20,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/components/ItemConsoleLog.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/session-recordings/player/inspector/components/ItemEvent.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T08:27:27Z",
+          "author": {
+            "__typename": "User",
+            "login": "TueHaulund"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53301,
+      "title": "feat(tasks): Restore --depth 1 for non-signals repo cloning",
+      "url": "https://github.com/PostHog/posthog/pull/53301",
+      "author": {
+        "__typename": "User",
+        "login": "Twixes"
+      },
+      "mergedAt": "2026-04-08T14:26:34Z",
+      "createdAt": "2026-04-03T10:02:18Z",
+      "additions": 64,
+      "deletions": 9,
+      "changedFiles": 6,
+      "labels": [],
+      "files": [
+        {
+          "path": "products/tasks/backend/services/docker_sandbox.py"
+        },
+        {
+          "path": "products/tasks/backend/services/modal_sandbox.py"
+        },
+        {
+          "path": "products/tasks/backend/services/sandbox.py"
+        },
+        {
+          "path": "products/tasks/backend/services/test_docker_sandbox.py"
+        },
+        {
+          "path": "products/tasks/backend/services/tests/test_modal_sandbox.py"
+        },
+        {
+          "path": "products/tasks/backend/temporal/process_task/activities/get_sandbox_for_repository.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T13:06:20Z",
+          "author": {
+            "__typename": "User",
+            "login": "joshsny"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53291,
+      "title": "fix(hogql-parser): add proper CJS/ESM dual module support",
+      "url": "https://github.com/PostHog/posthog/pull/53291",
+      "author": {
+        "__typename": "User",
+        "login": "georgemunyoro"
+      },
+      "mergedAt": "2026-04-08T23:34:12Z",
+      "createdAt": "2026-04-03T06:00:05Z",
+      "additions": 498,
+      "deletions": 1007,
+      "changedFiles": 9,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": ".github/workflows/build-hogql-parser.yml"
+        },
+        {
+          "path": "common/hogql_parser/CMakeLists.txt"
+        },
+        {
+          "path": "common/hogql_parser/index.cjs"
+        },
+        {
+          "path": "common/hogql_parser/package.json"
+        },
+        {
+          "path": "common/hogql_parser/setup.py"
+        },
+        {
+          "path": "frontend/jest.config.ts"
+        },
+        {
+          "path": "frontend/package.json"
+        },
+        {
+          "path": "frontend/src/lib/monaco/__tests__/hogqlParserCjs.test.ts"
+        },
+        {
+          "path": "pnpm-lock.yaml"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 16
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T15:18:46Z",
+          "author": {
+            "__typename": "User",
+            "login": "Gilbert09"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53275,
+      "title": "fix: fix traffic type classification bugs and add AI category granularity",
+      "url": "https://github.com/PostHog/posthog/pull/53275",
+      "author": {
+        "__typename": "User",
+        "login": "lricoy"
+      },
+      "mergedAt": "2026-04-08T01:42:49Z",
+      "createdAt": "2026-04-02T23:06:44Z",
+      "additions": 132,
+      "deletions": 78,
+      "changedFiles": 10,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/taxonomy/core-filter-definitions-by-group.json"
+        },
+        {
+          "path": "posthog/hogql/database/schema/test/test_traffic_type.py"
+        },
+        {
+          "path": "posthog/hogql/functions/bot_ua_fixtures.py"
+        },
+        {
+          "path": "posthog/hogql/functions/test/__snapshots__/test_traffic_type_snapshot.ambr"
+        },
+        {
+          "path": "posthog/hogql/functions/test/test_traffic_type_functions.py"
+        },
+        {
+          "path": "posthog/hogql/functions/test/test_traffic_type_real_ua.py"
+        },
+        {
+          "path": "posthog/hogql/functions/traffic_type.py"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/traffic_type.py"
+        },
+        {
+          "path": "posthog/management/commands/generate_bot_demo_data.py"
+        },
+        {
+          "path": "posthog/taxonomy/taxonomy.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T22:43:53Z",
+          "author": {
+            "__typename": "User",
+            "login": "georgemunyoro"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-03T02:09:38Z",
+          "author": {
+            "__typename": "User",
+            "login": "jabahamondes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53269,
+      "title": "fix(hogql): align sessions v2 WHERE clause with sorting key toStartOfHour",
+      "url": "https://github.com/PostHog/posthog/pull/53269",
+      "author": {
+        "__typename": "User",
+        "login": "lricoy"
+      },
+      "mergedAt": "2026-04-08T14:52:13Z",
+      "createdAt": "2026-04-02T21:51:38Z",
+      "additions": 292,
+      "deletions": 281,
+      "changedFiles": 18,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/hogql/database/schema/util/test/__snapshots__/test_session_v2_where_clause_extractor.ambr"
+        },
+        {
+          "path": "posthog/hogql/database/schema/util/test/test_session_v2_where_clause_extractor.py"
+        },
+        {
+          "path": "posthog/hogql/database/schema/util/where_clause_extractor.py"
+        },
+        {
+          "path": "posthog/hogql/printer/clickhouse.py"
+        },
+        {
+          "path": "posthog/hogql/test/__snapshots__/test_query.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/experiments/test/experiment_query_runner/__snapshots__/test_session_properties.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/trends/test/__snapshots__/test_boxplot_trends_query_runner.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/trends/test/__snapshots__/test_formula.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/insights/trends/test/__snapshots__/test_trends.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/test/__snapshots__/test_session_profile_query.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/test/__snapshots__/test_sessions_query_runner.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/__snapshots__/test_external_clicks_table.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/__snapshots__/test_web_goals.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/__snapshots__/test_web_overview.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/__snapshots__/test_web_stats_pre_aggregated.ambr"
+        },
+        {
+          "path": "posthog/hogql_queries/web_analytics/test/__snapshots__/test_web_stats_table.ambr"
+        },
+        {
+          "path": "posthog/models/web_preaggregated/__snapshots__/test_web_pre_aggregated_timezones.ambr"
+        },
+        {
+          "path": "products/batch_exports/backend/tests/temporal/test_record_batch_model.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T13:59:21Z",
+          "author": {
+            "__typename": "User",
+            "login": "georgemunyoro"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53154,
+      "title": "feat(subscriptions): add weekday display to subscription summary",
+      "url": "https://github.com/PostHog/posthog/pull/53154",
+      "author": {
+        "__typename": "User",
+        "login": "vdekrijger"
+      },
+      "mergedAt": "2026-04-08T07:16:41Z",
+      "createdAt": "2026-04-02T07:03:39Z",
+      "additions": 487,
+      "deletions": 70,
+      "changedFiles": 19,
+      "labels": [
+        "update-snapshots"
+      ],
+      "files": [
+        {
+          "path": "ee/api/subscription.py"
+        },
+        {
+          "path": "ee/api/test/test_subscription.py"
+        },
+        {
+          "path": "frontend/__snapshots__/components-subscriptions--subscriptions--dark.png"
+        },
+        {
+          "path": "frontend/__snapshots__/components-subscriptions--subscriptions--light.png"
+        },
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/generated/core/api.ts"
+        },
+        {
+          "path": "frontend/src/lib/api.ts"
+        },
+        {
+          "path": "frontend/src/lib/components/Subscriptions/subscriptionsLogic.ts"
+        },
+        {
+          "path": "frontend/src/lib/components/Subscriptions/utils.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/Subscriptions/views/EditSubscription.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/Subscriptions/views/ManageSubscriptions.tsx"
+        },
+        {
+          "path": "frontend/src/test/mocks.ts"
+        },
+        {
+          "path": "frontend/src/types.ts"
+        },
+        {
+          "path": "posthog/models/subscription.py"
+        },
+        {
+          "path": "posthog/models/test/test_subscription_model.py"
+        },
+        {
+          "path": "posthog/temporal/subscriptions/types.py"
+        },
+        {
+          "path": "posthog/temporal/subscriptions/workflows.py"
+        },
+        {
+          "path": "posthog/temporal/tests/test_subscriptions_workflows.py"
+        },
+        {
+          "path": "services/mcp/definitions/core.yaml"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T19:35:07Z",
+          "author": {
+            "__typename": "User",
+            "login": "MattPua"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53139,
+      "title": "chore(web-analytics): move bot virtual event properties taxonomy",
+      "url": "https://github.com/PostHog/posthog/pull/53139",
+      "author": {
+        "__typename": "User",
+        "login": "lricoy"
+      },
+      "mergedAt": "2026-04-08T03:08:32Z",
+      "createdAt": "2026-04-02T02:10:44Z",
+      "additions": 52,
+      "deletions": 76,
+      "changedFiles": 3,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/api/test/test_property_definition.py"
+        },
+        {
+          "path": "posthog/hogql/functions/test/__snapshots__/test_traffic_type_snapshot.ambr"
+        },
+        {
+          "path": "posthog/taxonomy/property_definition_api.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 8
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53072,
+      "title": "chore: upgrade celery 5.3.6 to 5.6.3",
+      "url": "https://github.com/PostHog/posthog/pull/53072",
+      "author": {
+        "__typename": "User",
+        "login": "rnegron"
+      },
+      "mergedAt": "2026-04-08T14:18:56Z",
+      "createdAt": "2026-04-01T16:25:07Z",
+      "additions": 19,
+      "deletions": 17,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "pyproject.toml"
+        },
+        {
+          "path": "uv.lock"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 9
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-01T21:48:28Z",
+          "author": {
+            "__typename": "User",
+            "login": "gantoine"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 53001,
+      "title": "feat: accept Stripe Shared Payment Tokens in agentic provisioning",
+      "url": "https://github.com/PostHog/posthog/pull/53001",
+      "author": {
+        "__typename": "User",
+        "login": "MattBro"
+      },
+      "mergedAt": "2026-04-08T16:43:34Z",
+      "createdAt": "2026-04-01T10:35:06Z",
+      "additions": 190,
+      "deletions": 1,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "ee/api/agentic_provisioning/test/test_spt.py"
+        },
+        {
+          "path": "ee/api/agentic_provisioning/views.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 10
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T18:34:35Z",
+          "author": {
+            "__typename": "User",
+            "login": "pawel-cebula"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-04T14:49:33Z",
+          "author": {
+            "__typename": "User",
+            "login": "rafaeelaudibert"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52892,
+      "title": "feat(funnels): improve configuration of data warehouse sources",
+      "url": "https://github.com/PostHog/posthog/pull/52892",
+      "author": {
+        "__typename": "User",
+        "login": "thmsobrmlr"
+      },
+      "mergedAt": "2026-04-08T05:39:31Z",
+      "createdAt": "2026-03-31T14:43:59Z",
+      "additions": 392,
+      "deletions": 41,
+      "changedFiles": 8,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/InfiniteList.scss"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/InfiniteList.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/InfiniteSelectResults.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilter.test.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/TaxonomicFilterEmptyState.tsx"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/infiniteListLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/components/TaxonomicFilter/infiniteListLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/insights/filters/ActionFilter/ActionFilterRow/ActionFilterRow.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 12
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-07T13:46:00Z",
+          "author": {
+            "__typename": "User",
+            "login": "gesh"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52875,
+      "title": "feat: Enable open telemetry plugin via setting in Temporal",
+      "url": "https://github.com/PostHog/posthog/pull/52875",
+      "author": {
+        "__typename": "User",
+        "login": "tomasfarias"
+      },
+      "mergedAt": "2026-04-08T14:47:49Z",
+      "createdAt": "2026-03-31T13:27:41Z",
+      "additions": 35,
+      "deletions": 1,
+      "changedFiles": 4,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/management/commands/start_temporal_worker.py"
+        },
+        {
+          "path": "posthog/settings/temporal.py"
+        },
+        {
+          "path": "posthog/temporal/common/open_telemetry.py"
+        },
+        {
+          "path": "posthog/temporal/common/worker.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T10:23:15Z",
+          "author": {
+            "__typename": "User",
+            "login": "rossgray"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52819,
+      "title": "fix(cohorts): fix static cohort duplication truncation and add admin re-sync",
+      "url": "https://github.com/PostHog/posthog/pull/52819",
+      "author": {
+        "__typename": "User",
+        "login": "dmarticus"
+      },
+      "mergedAt": "2026-04-08T02:24:24Z",
+      "createdAt": "2026-03-31T00:39:26Z",
+      "additions": 63,
+      "deletions": 38,
+      "changedFiles": 4,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "posthog/admin/admins/cohort_admin.py"
+        },
+        {
+          "path": "posthog/api/test/test_feature_flag.py"
+        },
+        {
+          "path": "posthog/models/cohort/cohort.py"
+        },
+        {
+          "path": "posthog/models/cohort/test/test_util.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 7
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T02:16:55Z",
+          "author": {
+            "__typename": "User",
+            "login": "gustavohstrassburger"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52711,
+      "title": "feat(mcp): results formatting for lifecycle queries",
+      "url": "https://github.com/PostHog/posthog/pull/52711",
+      "author": {
+        "__typename": "User",
+        "login": "skoob13"
+      },
+      "mergedAt": "2026-04-08T08:31:42Z",
+      "createdAt": "2026-03-30T12:17:19Z",
+      "additions": 288,
+      "deletions": 106,
+      "changedFiles": 9,
+      "labels": [],
+      "files": [
+        {
+          "path": "ee/hogai/artifacts/test/test_manager.py"
+        },
+        {
+          "path": "ee/hogai/context/insight/format/__init__.py"
+        },
+        {
+          "path": "ee/hogai/context/insight/format/lifecycle.py"
+        },
+        {
+          "path": "ee/hogai/context/insight/format/test/test_format_query_results_for_llm.py"
+        },
+        {
+          "path": "ee/hogai/context/insight/format/test/test_lifecycle.py"
+        },
+        {
+          "path": "ee/hogai/context/insight/prompts.py"
+        },
+        {
+          "path": "ee/hogai/context/insight/query_executor.py"
+        },
+        {
+          "path": "ee/hogai/context/insight/test/test_query_executor.py"
+        },
+        {
+          "path": "ee/hogai/utils/types/base.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-30T14:29:22Z",
+          "author": {
+            "__typename": "User",
+            "login": "joshsny"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52472,
+      "title": "fix(data-warehouse): Dont default the sync anchor on any schema update",
+      "url": "https://github.com/PostHog/posthog/pull/52472",
+      "author": {
+        "__typename": "User",
+        "login": "Gilbert09"
+      },
+      "mergedAt": "2026-04-08T15:16:39Z",
+      "createdAt": "2026-03-26T18:23:44Z",
+      "additions": 2,
+      "deletions": 2,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "frontend/src/scenes/data-warehouse/settings/source/Schemas.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-26T19:01:41Z",
+          "author": {
+            "__typename": "User",
+            "login": "danielcarletti"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52416,
+      "title": "fix(data-warehouse): block creation of warehouse_source_webhook functions via hog_function API",
+      "url": "https://github.com/PostHog/posthog/pull/52416",
+      "author": {
+        "__typename": "User",
+        "login": "Gilbert09"
+      },
+      "mergedAt": "2026-04-08T16:14:01Z",
+      "createdAt": "2026-03-26T13:32:55Z",
+      "additions": 40,
+      "deletions": 0,
+      "changedFiles": 2,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/api/hog_function.py"
+        },
+        {
+          "path": "posthog/api/test/test_hog_function.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 4
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T16:13:58Z",
+          "author": {
+            "__typename": "User",
+            "login": "danielcarletti"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52282,
+      "title": "feat(replay): add session-level sentiment scoring to video summary",
+      "url": "https://github.com/PostHog/posthog/pull/52282",
+      "author": {
+        "__typename": "User",
+        "login": "fasyy612"
+      },
+      "mergedAt": "2026-04-08T09:03:31Z",
+      "createdAt": "2026-03-25T16:08:22Z",
+      "additions": 403,
+      "deletions": 2,
+      "changedFiles": 8,
+      "labels": [],
+      "files": [
+        {
+          "path": "ee/hogai/session_summaries/session/output_data.py"
+        },
+        {
+          "path": "ee/hogai/session_summaries/tests/conftest.py"
+        },
+        {
+          "path": "ee/hogai/session_summaries/tests/test_output_data.py"
+        },
+        {
+          "path": "posthog/models/resource_transfer/test/__snapshots__/test_visitor_field_snapshots.ambr"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/activities/a4_consolidate_video_segments.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/activities/a6_store_video_session_summary.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/types/video.py"
+        },
+        {
+          "path": "posthog/temporal/tests/ai/test_validate_and_clamp_sentiment.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 8
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T08:38:39Z",
+          "author": {
+            "__typename": "User",
+            "login": "TueHaulund"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52236,
+      "title": "chore: Bump temporalio",
+      "url": "https://github.com/PostHog/posthog/pull/52236",
+      "author": {
+        "__typename": "User",
+        "login": "tomasfarias"
+      },
+      "mergedAt": "2026-04-08T09:11:14Z",
+      "createdAt": "2026-03-25T11:40:30Z",
+      "additions": 51,
+      "deletions": 38,
+      "changedFiles": 21,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/management/commands/execute_temporal_workflow.py"
+        },
+        {
+          "path": "posthog/management/commands/get_temporal_workflow_count.py"
+        },
+        {
+          "path": "posthog/management/commands/start_temporal_worker.py"
+        },
+        {
+          "path": "posthog/management/commands/start_temporal_workflow.py"
+        },
+        {
+          "path": "posthog/temporal/ai/video_segment_clustering/activities/a2_fetch_segments.py"
+        },
+        {
+          "path": "posthog/temporal/common/client.py"
+        },
+        {
+          "path": "posthog/temporal/common/logger.py"
+        },
+        {
+          "path": "posthog/temporal/common/shutdown.py"
+        },
+        {
+          "path": "posthog/temporal/common/worker.py"
+        },
+        {
+          "path": "posthog/temporal/data_imports/sources/temporalio/temporalio.py"
+        },
+        {
+          "path": "posthog/temporal/data_modeling/activities/create_data_modeling_job.py"
+        },
+        {
+          "path": "posthog/temporal/data_modeling/run_workflow.py"
+        },
+        {
+          "path": "posthog/temporal/session_replay/session_summary/activities/patterns.py"
+        },
+        {
+          "path": "posthog/temporal/tests/conftest.py"
+        },
+        {
+          "path": "posthog/temporal/tests/session_replay/session_summary/test_summarize_session.py"
+        },
+        {
+          "path": "posthog/temporal/tests/session_replay/session_summary/test_summarize_session_group.py"
+        },
+        {
+          "path": "products/batch_exports/backend/temporal/backfill_batch_export.py"
+        },
+        {
+          "path": "products/batch_exports/backend/temporal/batch_exports.py"
+        },
+        {
+          "path": "products/batch_exports/backend/tests/temporal/conftest.py"
+        },
+        {
+          "path": "pyproject.toml"
+        },
+        {
+          "path": "uv.lock"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-30T10:37:02Z",
+          "author": {
+            "__typename": "User",
+            "login": "rossgray"
+          }
+        },
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-03-25T13:50:00Z",
+          "author": {
+            "__typename": "User",
+            "login": "gantoine"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 52070,
+      "title": "feat: error tracking denormalized fingerprints CH migration",
+      "url": "https://github.com/PostHog/posthog/pull/52070",
+      "author": {
+        "__typename": "User",
+        "login": "ablaszkiewicz"
+      },
+      "mergedAt": "2026-04-08T12:40:58Z",
+      "createdAt": "2026-03-24T12:48:40Z",
+      "additions": 353,
+      "deletions": 1,
+      "changedFiles": 7,
+      "labels": [
+        "stale"
+      ],
+      "files": [
+        {
+          "path": "posthog/clickhouse/migrations/0226_add_error_tracking_fingerprint_issue_state.py"
+        },
+        {
+          "path": "posthog/clickhouse/migrations/max_migration.txt"
+        },
+        {
+          "path": "posthog/clickhouse/schema.py"
+        },
+        {
+          "path": "posthog/clickhouse/test/__snapshots__/test_schema.ambr"
+        },
+        {
+          "path": "posthog/kafka_client/topics.py"
+        },
+        {
+          "path": "posthog/settings/data_stores.py"
+        },
+        {
+          "path": "products/error_tracking/backend/sql.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 15
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-08T12:28:06Z",
+          "author": {
+            "__typename": "User",
+            "login": "orian"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}

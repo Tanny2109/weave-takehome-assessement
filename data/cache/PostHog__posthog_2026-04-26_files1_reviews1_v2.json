@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 2,
+  "repo": "PostHog/posthog",
+  "day": "2026-04-26",
+  "fetchedAt": "2026-05-10T07:54:46Z",
+  "includeFiles": true,
+  "includeReviews": true,
+  "apiPages": 1,
+  "issueCount": 11,
+  "rateLimit": {
+    "cost": 4,
+    "remaining": 4452,
+    "resetAt": "2026-05-10T08:33:45Z"
+  },
+  "prs": [
+    {
+      "number": 56393,
+      "title": "fix(integrations): use stripe apps oauth token endpoint",
+      "url": "https://github.com/PostHog/posthog/pull/56393",
+      "author": {
+        "__typename": "User",
+        "login": "MattBro"
+      },
+      "mergedAt": "2026-04-26T22:33:26Z",
+      "createdAt": "2026-04-26T20:44:15Z",
+      "additions": 80,
+      "deletions": 3,
+      "changedFiles": 3,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/api/test/test_integration.py"
+        },
+        {
+          "path": "posthog/models/integration.py"
+        },
+        {
+          "path": "posthog/models/test/test_integration_model.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 2
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-26T22:16:35Z",
+          "author": {
+            "__typename": "User",
+            "login": "fercgomes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56379,
+      "title": "fix(logs): snap alert NextCheckAt timestamps to the canonical cadence grid",
+      "url": "https://github.com/PostHog/posthog/pull/56379",
+      "author": {
+        "__typename": "User",
+        "login": "jonmcwest"
+      },
+      "mergedAt": "2026-04-26T17:27:48Z",
+      "createdAt": "2026-04-26T16:14:21Z",
+      "additions": 276,
+      "deletions": 9,
+      "changedFiles": 2,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "products/logs/backend/alert_utils.py"
+        },
+        {
+          "path": "products/logs/backend/test/test_alert_utils.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56374,
+      "title": "fix(logs): track alert checkpoint unavailability via counter, not -1 sentinel",
+      "url": "https://github.com/PostHog/posthog/pull/56374",
+      "author": {
+        "__typename": "User",
+        "login": "jonmcwest"
+      },
+      "mergedAt": "2026-04-26T15:09:38Z",
+      "createdAt": "2026-04-26T13:36:38Z",
+      "additions": 39,
+      "deletions": 22,
+      "changedFiles": 4,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "products/logs/backend/temporal/activities.py"
+        },
+        {
+          "path": "products/logs/backend/temporal/metrics.py"
+        },
+        {
+          "path": "products/logs/backend/test/test_logs_alerting_activities.py"
+        },
+        {
+          "path": "products/logs/backend/test/test_logs_alerting_metrics.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56373,
+      "title": "fix(integrations): make stripe install_signature optional + require user confirmation on marketplace installs",
+      "url": "https://github.com/PostHog/posthog/pull/56373",
+      "author": {
+        "__typename": "User",
+        "login": "MattBro"
+      },
+      "mergedAt": "2026-04-26T17:13:40Z",
+      "createdAt": "2026-04-26T13:31:20Z",
+      "additions": 452,
+      "deletions": 76,
+      "changedFiles": 12,
+      "labels": [
+        "skip-inkeep-docs"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/lib/integrations/integrationsLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/lib/integrations/integrationsLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/StripeConfirmInstall/StripeConfirmInstall.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/StripeConfirmInstall/stripeConfirmInstallLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/StripeConfirmInstall/stripeConfirmInstallLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/appScenes.ts"
+        },
+        {
+          "path": "frontend/src/scenes/sceneTypes.ts"
+        },
+        {
+          "path": "frontend/src/scenes/scenes.ts"
+        },
+        {
+          "path": "frontend/src/scenes/urls.ts"
+        },
+        {
+          "path": "posthog/api/integration.py"
+        },
+        {
+          "path": "posthog/api/test/test_integration.py"
+        },
+        {
+          "path": "posthog/models/integration.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-26T17:00:42Z",
+          "author": {
+            "__typename": "User",
+            "login": "fercgomes"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56366,
+      "title": "chore(replay): use AI purple for summarize-recording button",
+      "url": "https://github.com/PostHog/posthog/pull/56366",
+      "author": {
+        "__typename": "User",
+        "login": "pauldambra"
+      },
+      "mergedAt": "2026-04-26T10:30:15Z",
+      "createdAt": "2026-04-26T09:08:10Z",
+      "additions": 2,
+      "deletions": 2,
+      "changedFiles": 1,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/session-recordings/playlist/SessionRecordingPreview.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56329,
+      "title": "feat(insights): hog-charts parity fixes for trends overlays",
+      "url": "https://github.com/PostHog/posthog/pull/56329",
+      "author": {
+        "__typename": "User",
+        "login": "sampennington"
+      },
+      "mergedAt": "2026-04-26T07:02:18Z",
+      "createdAt": "2026-04-25T11:13:48Z",
+      "additions": 423,
+      "deletions": 53,
+      "changedFiles": 10,
+      "labels": [
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/snapshots.yml"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/ConfidenceIntervals.stories.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/TrendLines.stories.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/ValueLabels.stories.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/charts/LineChart.tsx"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/canvas-renderer.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/scales.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/core/types.ts"
+        },
+        {
+          "path": "frontend/src/lib/hog-charts/overlays/ValueLabels.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/trends/viz/TrendsLineChartD3.tsx"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 6
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56224,
+      "title": "feat(cdp): Add function_id label to rate-limited counter",
+      "url": "https://github.com/PostHog/posthog/pull/56224",
+      "author": {
+        "__typename": "User",
+        "login": "dmarchuk"
+      },
+      "mergedAt": "2026-04-26T19:36:46Z",
+      "createdAt": "2026-04-24T16:05:44Z",
+      "additions": 3,
+      "deletions": 3,
+      "changedFiles": 2,
+      "labels": [
+        "skip-inkeep-docs"
+      ],
+      "files": [
+        {
+          "path": "nodejs/src/cdp/consumers/cdp-events.consumer.ts"
+        },
+        {
+          "path": "nodejs/src/cdp/consumers/metrics.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-24T17:34:40Z",
+          "author": {
+            "__typename": "User",
+            "login": "meikelmosby"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56219,
+      "title": "fix(workflows): increase workflow rate limit from 1000 to 10000",
+      "url": "https://github.com/PostHog/posthog/pull/56219",
+      "author": {
+        "__typename": "User",
+        "login": "meikelmosby"
+      },
+      "mergedAt": "2026-04-26T19:40:17Z",
+      "createdAt": "2026-04-24T15:34:26Z",
+      "additions": 2,
+      "deletions": 2,
+      "changedFiles": 1,
+      "labels": [],
+      "files": [
+        {
+          "path": "nodejs/src/cdp/config.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 1
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-26T19:40:14Z",
+          "author": {
+            "__typename": "User",
+            "login": "dmarchuk"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 56161,
+      "title": "fix(surveys): notify on survey dismissals",
+      "url": "https://github.com/PostHog/posthog/pull/56161",
+      "author": {
+        "__typename": "User",
+        "login": "lucasheriques"
+      },
+      "mergedAt": "2026-04-26T22:07:45Z",
+      "createdAt": "2026-04-24T11:54:58Z",
+      "additions": 94,
+      "deletions": 67,
+      "changedFiles": 7,
+      "labels": [
+        "graphite-merge-queue",
+        "stamphog"
+      ],
+      "files": [
+        {
+          "path": "frontend/src/scenes/hog-functions/sub-templates/sub-templates.ts"
+        },
+        {
+          "path": "frontend/src/scenes/surveys/components/SurveyNotificationModal.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/surveys/components/SurveyResponseKeysReference.tsx"
+        },
+        {
+          "path": "frontend/src/scenes/surveys/surveyNotificationModalLogic.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/surveys/surveyNotificationModalLogic.ts"
+        },
+        {
+          "path": "frontend/src/scenes/surveys/utils.test.ts"
+        },
+        {
+          "path": "frontend/src/scenes/surveys/utils.ts"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 3
+      },
+      "latestOpinionatedReviews": [],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55661,
+      "title": "fix(modeling): try to fix starved queue in modeling temporal",
+      "url": "https://github.com/PostHog/posthog/pull/55661",
+      "author": {
+        "__typename": "User",
+        "login": "andrewjmcgehee"
+      },
+      "mergedAt": "2026-04-26T20:38:34Z",
+      "createdAt": "2026-04-22T04:34:23Z",
+      "additions": 32,
+      "deletions": 28,
+      "changedFiles": 6,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/temporal/data_modeling/run_workflow.py"
+        },
+        {
+          "path": "posthog/temporal/data_modeling/workflows/execute_dag.py"
+        },
+        {
+          "path": "posthog/temporal/data_modeling/workflows/materialize_view.py"
+        },
+        {
+          "path": "products/data_warehouse/backend/data_load/saved_query_service.py"
+        },
+        {
+          "path": "products/data_warehouse/backend/test/test_saved_query_schedule.py"
+        },
+        {
+          "path": "products/endpoints/backend/tests/test_endpoint_materialization.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 5
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-22T06:53:48Z",
+          "author": {
+            "__typename": "User",
+            "login": "sakce"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    },
+    {
+      "number": 55553,
+      "title": "fix(modeling): only pause schedule after 5 consecutive timeout failures",
+      "url": "https://github.com/PostHog/posthog/pull/55553",
+      "author": {
+        "__typename": "User",
+        "login": "andrewjmcgehee"
+      },
+      "mergedAt": "2026-04-26T20:07:58Z",
+      "createdAt": "2026-04-21T15:48:59Z",
+      "additions": 400,
+      "deletions": 17,
+      "changedFiles": 4,
+      "labels": [],
+      "files": [
+        {
+          "path": "posthog/temporal/data_modeling/activities/fail_materialization.py"
+        },
+        {
+          "path": "posthog/temporal/data_modeling/run_workflow.py"
+        },
+        {
+          "path": "posthog/temporal/tests/data_modeling/test_materialize_view_activities.py"
+        },
+        {
+          "path": "posthog/temporal/tests/data_modeling/test_run_workflow.py"
+        }
+      ],
+      "filesFetched": true,
+      "commits": {
+        "totalCount": 9
+      },
+      "latestOpinionatedReviews": [
+        {
+          "state": "APPROVED",
+          "submittedAt": "2026-04-21T17:20:41Z",
+          "author": {
+            "__typename": "User",
+            "login": "sakce"
+          }
+        }
+      ],
+      "reviewMetadataFetched": true
+    }
+  ]
+}
